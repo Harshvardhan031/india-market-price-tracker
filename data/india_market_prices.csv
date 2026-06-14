@@ -1,0 +1,1201 @@
+date,month,city,commodity,price,unit,category
+2024-01-01,January 2024,Mumbai,Tomato,34.07,kg,Vegetable
+2024-01-01,January 2024,Mumbai,Onion,30.05,kg,Vegetable
+2024-01-01,January 2024,Mumbai,Potato,23.53,kg,Vegetable
+2024-01-01,January 2024,Mumbai,Rice,63.87,kg,Grain
+2024-01-01,January 2024,Mumbai,Wheat Flour,44.42,kg,Grain
+2024-01-01,January 2024,Mumbai,Milk,64.41,litre,Dairy/Oil
+2024-01-01,January 2024,Mumbai,Petrol,113.22,litre,Fuel
+2024-01-01,January 2024,Mumbai,Diesel,107.29,litre,Fuel
+2024-01-01,January 2024,Mumbai,Cooking Oil,151.01,litre,Dairy/Oil
+2024-01-01,January 2024,Mumbai,Sugar,52.83,kg,Grain
+2024-01-01,January 2024,Delhi,Tomato,31.42,kg,Vegetable
+2024-01-01,January 2024,Delhi,Onion,28.79,kg,Vegetable
+2024-01-01,January 2024,Delhi,Potato,22.73,kg,Vegetable
+2024-01-01,January 2024,Delhi,Rice,58.76,kg,Grain
+2024-01-01,January 2024,Delhi,Wheat Flour,42.6,kg,Grain
+2024-01-01,January 2024,Delhi,Milk,61.78,litre,Dairy/Oil
+2024-01-01,January 2024,Delhi,Petrol,111.08,litre,Fuel
+2024-01-01,January 2024,Delhi,Diesel,99.25,litre,Fuel
+2024-01-01,January 2024,Delhi,Cooking Oil,142.03,litre,Dairy/Oil
+2024-01-01,January 2024,Delhi,Sugar,48.47,kg,Grain
+2024-01-01,January 2024,Bangalore,Tomato,33.98,kg,Vegetable
+2024-01-01,January 2024,Bangalore,Onion,26.99,kg,Vegetable
+2024-01-01,January 2024,Bangalore,Potato,21.93,kg,Vegetable
+2024-01-01,January 2024,Bangalore,Rice,60.78,kg,Grain
+2024-01-01,January 2024,Bangalore,Wheat Flour,44.6,kg,Grain
+2024-01-01,January 2024,Bangalore,Milk,66.81,litre,Dairy/Oil
+2024-01-01,January 2024,Bangalore,Petrol,111.9,litre,Fuel
+2024-01-01,January 2024,Bangalore,Diesel,100.94,litre,Fuel
+2024-01-01,January 2024,Bangalore,Cooking Oil,146.95,litre,Dairy/Oil
+2024-01-01,January 2024,Bangalore,Sugar,48.11,kg,Grain
+2024-01-01,January 2024,Ahmedabad,Tomato,30.32,kg,Vegetable
+2024-01-01,January 2024,Ahmedabad,Onion,24.18,kg,Vegetable
+2024-01-01,January 2024,Ahmedabad,Potato,19.13,kg,Vegetable
+2024-01-01,January 2024,Ahmedabad,Rice,57.47,kg,Grain
+2024-01-01,January 2024,Ahmedabad,Wheat Flour,41.86,kg,Grain
+2024-01-01,January 2024,Ahmedabad,Milk,59.79,litre,Dairy/Oil
+2024-01-01,January 2024,Ahmedabad,Petrol,100.99,litre,Fuel
+2024-01-01,January 2024,Ahmedabad,Diesel,86.38,litre,Fuel
+2024-01-01,January 2024,Ahmedabad,Cooking Oil,132.4,litre,Dairy/Oil
+2024-01-01,January 2024,Ahmedabad,Sugar,44.73,kg,Grain
+2024-01-01,January 2024,Pune,Tomato,31.18,kg,Vegetable
+2024-01-01,January 2024,Pune,Onion,26.99,kg,Vegetable
+2024-01-01,January 2024,Pune,Potato,20.59,kg,Vegetable
+2024-01-01,January 2024,Pune,Rice,61.83,kg,Grain
+2024-01-01,January 2024,Pune,Wheat Flour,42.16,kg,Grain
+2024-01-01,January 2024,Pune,Milk,63.66,litre,Dairy/Oil
+2024-01-01,January 2024,Pune,Petrol,109.15,litre,Fuel
+2024-01-01,January 2024,Pune,Diesel,97.4,litre,Fuel
+2024-01-01,January 2024,Pune,Cooking Oil,141.06,litre,Dairy/Oil
+2024-01-01,January 2024,Pune,Sugar,47.07,kg,Grain
+2024-01-01,January 2024,Surat,Tomato,32.04,kg,Vegetable
+2024-01-01,January 2024,Surat,Onion,26.2,kg,Vegetable
+2024-01-01,January 2024,Surat,Potato,21.3,kg,Vegetable
+2024-01-01,January 2024,Surat,Rice,58.31,kg,Grain
+2024-01-01,January 2024,Surat,Wheat Flour,41.2,kg,Grain
+2024-01-01,January 2024,Surat,Milk,61.66,litre,Dairy/Oil
+2024-01-01,January 2024,Surat,Petrol,100.74,litre,Fuel
+2024-01-01,January 2024,Surat,Diesel,89.01,litre,Fuel
+2024-01-01,January 2024,Surat,Cooking Oil,126.57,litre,Dairy/Oil
+2024-01-01,January 2024,Surat,Sugar,45.1,kg,Grain
+2024-01-01,January 2024,Jaipur,Tomato,28.78,kg,Vegetable
+2024-01-01,January 2024,Jaipur,Onion,23.7,kg,Vegetable
+2024-01-01,January 2024,Jaipur,Potato,20.04,kg,Vegetable
+2024-01-01,January 2024,Jaipur,Rice,52.59,kg,Grain
+2024-01-01,January 2024,Jaipur,Wheat Flour,37.95,kg,Grain
+2024-01-01,January 2024,Jaipur,Milk,56.5,litre,Dairy/Oil
+2024-01-01,January 2024,Jaipur,Petrol,96.32,litre,Fuel
+2024-01-01,January 2024,Jaipur,Diesel,89.94,litre,Fuel
+2024-01-01,January 2024,Jaipur,Cooking Oil,120.74,litre,Dairy/Oil
+2024-01-01,January 2024,Jaipur,Sugar,45.78,kg,Grain
+2024-01-01,January 2024,Lucknow,Tomato,29.28,kg,Vegetable
+2024-01-01,January 2024,Lucknow,Onion,23.03,kg,Vegetable
+2024-01-01,January 2024,Lucknow,Potato,18.06,kg,Vegetable
+2024-01-01,January 2024,Lucknow,Rice,53.9,kg,Grain
+2024-01-01,January 2024,Lucknow,Wheat Flour,38.79,kg,Grain
+2024-01-01,January 2024,Lucknow,Milk,56.36,litre,Dairy/Oil
+2024-01-01,January 2024,Lucknow,Petrol,100.5,litre,Fuel
+2024-01-01,January 2024,Lucknow,Diesel,81.86,litre,Fuel
+2024-01-01,January 2024,Lucknow,Cooking Oil,121.75,litre,Dairy/Oil
+2024-01-01,January 2024,Lucknow,Sugar,41.11,kg,Grain
+2024-01-01,January 2024,Kolkata,Tomato,30.47,kg,Vegetable
+2024-01-01,January 2024,Kolkata,Onion,24.8,kg,Vegetable
+2024-01-01,January 2024,Kolkata,Potato,19.27,kg,Vegetable
+2024-01-01,January 2024,Kolkata,Rice,51.55,kg,Grain
+2024-01-01,January 2024,Kolkata,Wheat Flour,38.46,kg,Grain
+2024-01-01,January 2024,Kolkata,Milk,55.85,litre,Dairy/Oil
+2024-01-01,January 2024,Kolkata,Petrol,103.26,litre,Fuel
+2024-01-01,January 2024,Kolkata,Diesel,89.41,litre,Fuel
+2024-01-01,January 2024,Kolkata,Cooking Oil,132.33,litre,Dairy/Oil
+2024-01-01,January 2024,Kolkata,Sugar,43.98,kg,Grain
+2024-01-01,January 2024,Chennai,Tomato,30.3,kg,Vegetable
+2024-01-01,January 2024,Chennai,Onion,26.81,kg,Vegetable
+2024-01-01,January 2024,Chennai,Potato,21.55,kg,Vegetable
+2024-01-01,January 2024,Chennai,Rice,58.1,kg,Grain
+2024-01-01,January 2024,Chennai,Wheat Flour,43.14,kg,Grain
+2024-01-01,January 2024,Chennai,Milk,60.86,litre,Dairy/Oil
+2024-01-01,January 2024,Chennai,Petrol,108.4,litre,Fuel
+2024-01-01,January 2024,Chennai,Diesel,93.82,litre,Fuel
+2024-01-01,January 2024,Chennai,Cooking Oil,130.02,litre,Dairy/Oil
+2024-01-01,January 2024,Chennai,Sugar,45.4,kg,Grain
+2024-02-01,February 2024,Mumbai,Tomato,32.88,kg,Vegetable
+2024-02-01,February 2024,Mumbai,Onion,29.14,kg,Vegetable
+2024-02-01,February 2024,Mumbai,Potato,22.57,kg,Vegetable
+2024-02-01,February 2024,Mumbai,Rice,63.3,kg,Grain
+2024-02-01,February 2024,Mumbai,Wheat Flour,47.87,kg,Grain
+2024-02-01,February 2024,Mumbai,Milk,65.03,litre,Dairy/Oil
+2024-02-01,February 2024,Mumbai,Petrol,117.39,litre,Fuel
+2024-02-01,February 2024,Mumbai,Diesel,106.14,litre,Fuel
+2024-02-01,February 2024,Mumbai,Cooking Oil,145.45,litre,Dairy/Oil
+2024-02-01,February 2024,Mumbai,Sugar,49.56,kg,Grain
+2024-02-01,February 2024,Delhi,Tomato,32.31,kg,Vegetable
+2024-02-01,February 2024,Delhi,Onion,26.57,kg,Vegetable
+2024-02-01,February 2024,Delhi,Potato,22.95,kg,Vegetable
+2024-02-01,February 2024,Delhi,Rice,62.36,kg,Grain
+2024-02-01,February 2024,Delhi,Wheat Flour,44.59,kg,Grain
+2024-02-01,February 2024,Delhi,Milk,66.17,litre,Dairy/Oil
+2024-02-01,February 2024,Delhi,Petrol,116.74,litre,Fuel
+2024-02-01,February 2024,Delhi,Diesel,95.9,litre,Fuel
+2024-02-01,February 2024,Delhi,Cooking Oil,148.61,litre,Dairy/Oil
+2024-02-01,February 2024,Delhi,Sugar,49.69,kg,Grain
+2024-02-01,February 2024,Bangalore,Tomato,34.63,kg,Vegetable
+2024-02-01,February 2024,Bangalore,Onion,29.11,kg,Vegetable
+2024-02-01,February 2024,Bangalore,Potato,21.99,kg,Vegetable
+2024-02-01,February 2024,Bangalore,Rice,59.2,kg,Grain
+2024-02-01,February 2024,Bangalore,Wheat Flour,43.58,kg,Grain
+2024-02-01,February 2024,Bangalore,Milk,64.49,litre,Dairy/Oil
+2024-02-01,February 2024,Bangalore,Petrol,119.03,litre,Fuel
+2024-02-01,February 2024,Bangalore,Diesel,104.44,litre,Fuel
+2024-02-01,February 2024,Bangalore,Cooking Oil,138.42,litre,Dairy/Oil
+2024-02-01,February 2024,Bangalore,Sugar,50.45,kg,Grain
+2024-02-01,February 2024,Ahmedabad,Tomato,29.75,kg,Vegetable
+2024-02-01,February 2024,Ahmedabad,Onion,24.31,kg,Vegetable
+2024-02-01,February 2024,Ahmedabad,Potato,19.24,kg,Vegetable
+2024-02-01,February 2024,Ahmedabad,Rice,54.11,kg,Grain
+2024-02-01,February 2024,Ahmedabad,Wheat Flour,41.77,kg,Grain
+2024-02-01,February 2024,Ahmedabad,Milk,56.97,litre,Dairy/Oil
+2024-02-01,February 2024,Ahmedabad,Petrol,103.19,litre,Fuel
+2024-02-01,February 2024,Ahmedabad,Diesel,91.83,litre,Fuel
+2024-02-01,February 2024,Ahmedabad,Cooking Oil,128.23,litre,Dairy/Oil
+2024-02-01,February 2024,Ahmedabad,Sugar,47.12,kg,Grain
+2024-02-01,February 2024,Pune,Tomato,33.9,kg,Vegetable
+2024-02-01,February 2024,Pune,Onion,26.33,kg,Vegetable
+2024-02-01,February 2024,Pune,Potato,21.59,kg,Vegetable
+2024-02-01,February 2024,Pune,Rice,58.22,kg,Grain
+2024-02-01,February 2024,Pune,Wheat Flour,42.27,kg,Grain
+2024-02-01,February 2024,Pune,Milk,59.74,litre,Dairy/Oil
+2024-02-01,February 2024,Pune,Petrol,112.46,litre,Fuel
+2024-02-01,February 2024,Pune,Diesel,97.23,litre,Fuel
+2024-02-01,February 2024,Pune,Cooking Oil,134.1,litre,Dairy/Oil
+2024-02-01,February 2024,Pune,Sugar,47.52,kg,Grain
+2024-02-01,February 2024,Surat,Tomato,31.85,kg,Vegetable
+2024-02-01,February 2024,Surat,Onion,24.84,kg,Vegetable
+2024-02-01,February 2024,Surat,Potato,19.68,kg,Vegetable
+2024-02-01,February 2024,Surat,Rice,56.04,kg,Grain
+2024-02-01,February 2024,Surat,Wheat Flour,42.78,kg,Grain
+2024-02-01,February 2024,Surat,Milk,57.63,litre,Dairy/Oil
+2024-02-01,February 2024,Surat,Petrol,106.87,litre,Fuel
+2024-02-01,February 2024,Surat,Diesel,94.2,litre,Fuel
+2024-02-01,February 2024,Surat,Cooking Oil,129.12,litre,Dairy/Oil
+2024-02-01,February 2024,Surat,Sugar,46.95,kg,Grain
+2024-02-01,February 2024,Jaipur,Tomato,28.72,kg,Vegetable
+2024-02-01,February 2024,Jaipur,Onion,24.57,kg,Vegetable
+2024-02-01,February 2024,Jaipur,Potato,19.66,kg,Vegetable
+2024-02-01,February 2024,Jaipur,Rice,53.54,kg,Grain
+2024-02-01,February 2024,Jaipur,Wheat Flour,37.21,kg,Grain
+2024-02-01,February 2024,Jaipur,Milk,58.15,litre,Dairy/Oil
+2024-02-01,February 2024,Jaipur,Petrol,98.12,litre,Fuel
+2024-02-01,February 2024,Jaipur,Diesel,84.56,litre,Fuel
+2024-02-01,February 2024,Jaipur,Cooking Oil,120.31,litre,Dairy/Oil
+2024-02-01,February 2024,Jaipur,Sugar,44.05,kg,Grain
+2024-02-01,February 2024,Lucknow,Tomato,29.01,kg,Vegetable
+2024-02-01,February 2024,Lucknow,Onion,22.6,kg,Vegetable
+2024-02-01,February 2024,Lucknow,Potato,19.02,kg,Vegetable
+2024-02-01,February 2024,Lucknow,Rice,50.82,kg,Grain
+2024-02-01,February 2024,Lucknow,Wheat Flour,38.55,kg,Grain
+2024-02-01,February 2024,Lucknow,Milk,53.31,litre,Dairy/Oil
+2024-02-01,February 2024,Lucknow,Petrol,99.72,litre,Fuel
+2024-02-01,February 2024,Lucknow,Diesel,84.53,litre,Fuel
+2024-02-01,February 2024,Lucknow,Cooking Oil,128.89,litre,Dairy/Oil
+2024-02-01,February 2024,Lucknow,Sugar,41.2,kg,Grain
+2024-02-01,February 2024,Kolkata,Tomato,28.93,kg,Vegetable
+2024-02-01,February 2024,Kolkata,Onion,23.55,kg,Vegetable
+2024-02-01,February 2024,Kolkata,Potato,20.43,kg,Vegetable
+2024-02-01,February 2024,Kolkata,Rice,55.93,kg,Grain
+2024-02-01,February 2024,Kolkata,Wheat Flour,38.25,kg,Grain
+2024-02-01,February 2024,Kolkata,Milk,57.75,litre,Dairy/Oil
+2024-02-01,February 2024,Kolkata,Petrol,104.14,litre,Fuel
+2024-02-01,February 2024,Kolkata,Diesel,88.69,litre,Fuel
+2024-02-01,February 2024,Kolkata,Cooking Oil,127.78,litre,Dairy/Oil
+2024-02-01,February 2024,Kolkata,Sugar,42.96,kg,Grain
+2024-02-01,February 2024,Chennai,Tomato,30.22,kg,Vegetable
+2024-02-01,February 2024,Chennai,Onion,27.29,kg,Vegetable
+2024-02-01,February 2024,Chennai,Potato,21.84,kg,Vegetable
+2024-02-01,February 2024,Chennai,Rice,58.52,kg,Grain
+2024-02-01,February 2024,Chennai,Wheat Flour,41.32,kg,Grain
+2024-02-01,February 2024,Chennai,Milk,59.98,litre,Dairy/Oil
+2024-02-01,February 2024,Chennai,Petrol,110.59,litre,Fuel
+2024-02-01,February 2024,Chennai,Diesel,98.25,litre,Fuel
+2024-02-01,February 2024,Chennai,Cooking Oil,141.78,litre,Dairy/Oil
+2024-02-01,February 2024,Chennai,Sugar,48.57,kg,Grain
+2024-03-01,March 2024,Mumbai,Tomato,34.99,kg,Vegetable
+2024-03-01,March 2024,Mumbai,Onion,27.55,kg,Vegetable
+2024-03-01,March 2024,Mumbai,Potato,22.22,kg,Vegetable
+2024-03-01,March 2024,Mumbai,Rice,65.77,kg,Grain
+2024-03-01,March 2024,Mumbai,Wheat Flour,46.49,kg,Grain
+2024-03-01,March 2024,Mumbai,Milk,63.43,litre,Dairy/Oil
+2024-03-01,March 2024,Mumbai,Petrol,113.73,litre,Fuel
+2024-03-01,March 2024,Mumbai,Diesel,105.19,litre,Fuel
+2024-03-01,March 2024,Mumbai,Cooking Oil,142.1,litre,Dairy/Oil
+2024-03-01,March 2024,Mumbai,Sugar,49.99,kg,Grain
+2024-03-01,March 2024,Delhi,Tomato,33.16,kg,Vegetable
+2024-03-01,March 2024,Delhi,Onion,28.03,kg,Vegetable
+2024-03-01,March 2024,Delhi,Potato,22.33,kg,Vegetable
+2024-03-01,March 2024,Delhi,Rice,58.83,kg,Grain
+2024-03-01,March 2024,Delhi,Wheat Flour,44.93,kg,Grain
+2024-03-01,March 2024,Delhi,Milk,62.12,litre,Dairy/Oil
+2024-03-01,March 2024,Delhi,Petrol,111.32,litre,Fuel
+2024-03-01,March 2024,Delhi,Diesel,101.44,litre,Fuel
+2024-03-01,March 2024,Delhi,Cooking Oil,145.14,litre,Dairy/Oil
+2024-03-01,March 2024,Delhi,Sugar,51.23,kg,Grain
+2024-03-01,March 2024,Bangalore,Tomato,34.13,kg,Vegetable
+2024-03-01,March 2024,Bangalore,Onion,28.19,kg,Vegetable
+2024-03-01,March 2024,Bangalore,Potato,21.49,kg,Vegetable
+2024-03-01,March 2024,Bangalore,Rice,60.79,kg,Grain
+2024-03-01,March 2024,Bangalore,Wheat Flour,43.75,kg,Grain
+2024-03-01,March 2024,Bangalore,Milk,63.3,litre,Dairy/Oil
+2024-03-01,March 2024,Bangalore,Petrol,120.82,litre,Fuel
+2024-03-01,March 2024,Bangalore,Diesel,99.72,litre,Fuel
+2024-03-01,March 2024,Bangalore,Cooking Oil,151.31,litre,Dairy/Oil
+2024-03-01,March 2024,Bangalore,Sugar,51.06,kg,Grain
+2024-03-01,March 2024,Ahmedabad,Tomato,30.88,kg,Vegetable
+2024-03-01,March 2024,Ahmedabad,Onion,25.01,kg,Vegetable
+2024-03-01,March 2024,Ahmedabad,Potato,20.15,kg,Vegetable
+2024-03-01,March 2024,Ahmedabad,Rice,54.96,kg,Grain
+2024-03-01,March 2024,Ahmedabad,Wheat Flour,38.78,kg,Grain
+2024-03-01,March 2024,Ahmedabad,Milk,59.29,litre,Dairy/Oil
+2024-03-01,March 2024,Ahmedabad,Petrol,100.74,litre,Fuel
+2024-03-01,March 2024,Ahmedabad,Diesel,85.72,litre,Fuel
+2024-03-01,March 2024,Ahmedabad,Cooking Oil,131.89,litre,Dairy/Oil
+2024-03-01,March 2024,Ahmedabad,Sugar,43.55,kg,Grain
+2024-03-01,March 2024,Pune,Tomato,33.83,kg,Vegetable
+2024-03-01,March 2024,Pune,Onion,28.23,kg,Vegetable
+2024-03-01,March 2024,Pune,Potato,22.5,kg,Vegetable
+2024-03-01,March 2024,Pune,Rice,58.63,kg,Grain
+2024-03-01,March 2024,Pune,Wheat Flour,41.11,kg,Grain
+2024-03-01,March 2024,Pune,Milk,65.32,litre,Dairy/Oil
+2024-03-01,March 2024,Pune,Petrol,110.44,litre,Fuel
+2024-03-01,March 2024,Pune,Diesel,101.74,litre,Fuel
+2024-03-01,March 2024,Pune,Cooking Oil,146.91,litre,Dairy/Oil
+2024-03-01,March 2024,Pune,Sugar,50.32,kg,Grain
+2024-03-01,March 2024,Surat,Tomato,29.97,kg,Vegetable
+2024-03-01,March 2024,Surat,Onion,25.21,kg,Vegetable
+2024-03-01,March 2024,Surat,Potato,21.12,kg,Vegetable
+2024-03-01,March 2024,Surat,Rice,55.07,kg,Grain
+2024-03-01,March 2024,Surat,Wheat Flour,39.45,kg,Grain
+2024-03-01,March 2024,Surat,Milk,59.5,litre,Dairy/Oil
+2024-03-01,March 2024,Surat,Petrol,109.64,litre,Fuel
+2024-03-01,March 2024,Surat,Diesel,93.6,litre,Fuel
+2024-03-01,March 2024,Surat,Cooking Oil,133.53,litre,Dairy/Oil
+2024-03-01,March 2024,Surat,Sugar,44.05,kg,Grain
+2024-03-01,March 2024,Jaipur,Tomato,29.43,kg,Vegetable
+2024-03-01,March 2024,Jaipur,Onion,25.44,kg,Vegetable
+2024-03-01,March 2024,Jaipur,Potato,18.7,kg,Vegetable
+2024-03-01,March 2024,Jaipur,Rice,53.45,kg,Grain
+2024-03-01,March 2024,Jaipur,Wheat Flour,40.26,kg,Grain
+2024-03-01,March 2024,Jaipur,Milk,57.61,litre,Dairy/Oil
+2024-03-01,March 2024,Jaipur,Petrol,101.88,litre,Fuel
+2024-03-01,March 2024,Jaipur,Diesel,89.07,litre,Fuel
+2024-03-01,March 2024,Jaipur,Cooking Oil,124.33,litre,Dairy/Oil
+2024-03-01,March 2024,Jaipur,Sugar,42.75,kg,Grain
+2024-03-01,March 2024,Lucknow,Tomato,29.38,kg,Vegetable
+2024-03-01,March 2024,Lucknow,Onion,24.49,kg,Vegetable
+2024-03-01,March 2024,Lucknow,Potato,19.7,kg,Vegetable
+2024-03-01,March 2024,Lucknow,Rice,54.41,kg,Grain
+2024-03-01,March 2024,Lucknow,Wheat Flour,38.04,kg,Grain
+2024-03-01,March 2024,Lucknow,Milk,55.11,litre,Dairy/Oil
+2024-03-01,March 2024,Lucknow,Petrol,100.77,litre,Fuel
+2024-03-01,March 2024,Lucknow,Diesel,86.78,litre,Fuel
+2024-03-01,March 2024,Lucknow,Cooking Oil,125.99,litre,Dairy/Oil
+2024-03-01,March 2024,Lucknow,Sugar,44.01,kg,Grain
+2024-03-01,March 2024,Kolkata,Tomato,30.55,kg,Vegetable
+2024-03-01,March 2024,Kolkata,Onion,24.1,kg,Vegetable
+2024-03-01,March 2024,Kolkata,Potato,19.36,kg,Vegetable
+2024-03-01,March 2024,Kolkata,Rice,51.71,kg,Grain
+2024-03-01,March 2024,Kolkata,Wheat Flour,39.51,kg,Grain
+2024-03-01,March 2024,Kolkata,Milk,54.2,litre,Dairy/Oil
+2024-03-01,March 2024,Kolkata,Petrol,100.59,litre,Fuel
+2024-03-01,March 2024,Kolkata,Diesel,88.58,litre,Fuel
+2024-03-01,March 2024,Kolkata,Cooking Oil,124.68,litre,Dairy/Oil
+2024-03-01,March 2024,Kolkata,Sugar,44.5,kg,Grain
+2024-03-01,March 2024,Chennai,Tomato,30.02,kg,Vegetable
+2024-03-01,March 2024,Chennai,Onion,25.04,kg,Vegetable
+2024-03-01,March 2024,Chennai,Potato,21.68,kg,Vegetable
+2024-03-01,March 2024,Chennai,Rice,56.94,kg,Grain
+2024-03-01,March 2024,Chennai,Wheat Flour,40.43,kg,Grain
+2024-03-01,March 2024,Chennai,Milk,61.04,litre,Dairy/Oil
+2024-03-01,March 2024,Chennai,Petrol,111.07,litre,Fuel
+2024-03-01,March 2024,Chennai,Diesel,91.81,litre,Fuel
+2024-03-01,March 2024,Chennai,Cooking Oil,138.18,litre,Dairy/Oil
+2024-03-01,March 2024,Chennai,Sugar,45.29,kg,Grain
+2024-04-01,April 2024,Mumbai,Tomato,39.54,kg,Vegetable
+2024-04-01,April 2024,Mumbai,Onion,34.61,kg,Vegetable
+2024-04-01,April 2024,Mumbai,Potato,27.71,kg,Vegetable
+2024-04-01,April 2024,Mumbai,Rice,76.94,kg,Grain
+2024-04-01,April 2024,Mumbai,Wheat Flour,56.45,kg,Grain
+2024-04-01,April 2024,Mumbai,Milk,83.85,litre,Dairy/Oil
+2024-04-01,April 2024,Mumbai,Petrol,142.37,litre,Fuel
+2024-04-01,April 2024,Mumbai,Diesel,122.0,litre,Fuel
+2024-04-01,April 2024,Mumbai,Cooking Oil,184.7,litre,Dairy/Oil
+2024-04-01,April 2024,Mumbai,Sugar,60.68,kg,Grain
+2024-04-01,April 2024,Delhi,Tomato,39.36,kg,Vegetable
+2024-04-01,April 2024,Delhi,Onion,31.61,kg,Vegetable
+2024-04-01,April 2024,Delhi,Potato,25.15,kg,Vegetable
+2024-04-01,April 2024,Delhi,Rice,75.96,kg,Grain
+2024-04-01,April 2024,Delhi,Wheat Flour,54.57,kg,Grain
+2024-04-01,April 2024,Delhi,Milk,78.06,litre,Dairy/Oil
+2024-04-01,April 2024,Delhi,Petrol,134.72,litre,Fuel
+2024-04-01,April 2024,Delhi,Diesel,114.92,litre,Fuel
+2024-04-01,April 2024,Delhi,Cooking Oil,165.7,litre,Dairy/Oil
+2024-04-01,April 2024,Delhi,Sugar,57.92,kg,Grain
+2024-04-01,April 2024,Bangalore,Tomato,40.52,kg,Vegetable
+2024-04-01,April 2024,Bangalore,Onion,34.32,kg,Vegetable
+2024-04-01,April 2024,Bangalore,Potato,27.31,kg,Vegetable
+2024-04-01,April 2024,Bangalore,Rice,72.29,kg,Grain
+2024-04-01,April 2024,Bangalore,Wheat Flour,56.21,kg,Grain
+2024-04-01,April 2024,Bangalore,Milk,79.81,litre,Dairy/Oil
+2024-04-01,April 2024,Bangalore,Petrol,139.18,litre,Fuel
+2024-04-01,April 2024,Bangalore,Diesel,122.31,litre,Fuel
+2024-04-01,April 2024,Bangalore,Cooking Oil,173.32,litre,Dairy/Oil
+2024-04-01,April 2024,Bangalore,Sugar,58.95,kg,Grain
+2024-04-01,April 2024,Ahmedabad,Tomato,35.48,kg,Vegetable
+2024-04-01,April 2024,Ahmedabad,Onion,30.77,kg,Vegetable
+2024-04-01,April 2024,Ahmedabad,Potato,22.83,kg,Vegetable
+2024-04-01,April 2024,Ahmedabad,Rice,63.47,kg,Grain
+2024-04-01,April 2024,Ahmedabad,Wheat Flour,45.82,kg,Grain
+2024-04-01,April 2024,Ahmedabad,Milk,66.4,litre,Dairy/Oil
+2024-04-01,April 2024,Ahmedabad,Petrol,127.99,litre,Fuel
+2024-04-01,April 2024,Ahmedabad,Diesel,110.2,litre,Fuel
+2024-04-01,April 2024,Ahmedabad,Cooking Oil,155.6,litre,Dairy/Oil
+2024-04-01,April 2024,Ahmedabad,Sugar,51.83,kg,Grain
+2024-04-01,April 2024,Pune,Tomato,38.85,kg,Vegetable
+2024-04-01,April 2024,Pune,Onion,32.31,kg,Vegetable
+2024-04-01,April 2024,Pune,Potato,25.07,kg,Vegetable
+2024-04-01,April 2024,Pune,Rice,70.81,kg,Grain
+2024-04-01,April 2024,Pune,Wheat Flour,51.31,kg,Grain
+2024-04-01,April 2024,Pune,Milk,76.04,litre,Dairy/Oil
+2024-04-01,April 2024,Pune,Petrol,135.29,litre,Fuel
+2024-04-01,April 2024,Pune,Diesel,111.34,litre,Fuel
+2024-04-01,April 2024,Pune,Cooking Oil,166.37,litre,Dairy/Oil
+2024-04-01,April 2024,Pune,Sugar,59.05,kg,Grain
+2024-04-01,April 2024,Surat,Tomato,36.73,kg,Vegetable
+2024-04-01,April 2024,Surat,Onion,31.69,kg,Vegetable
+2024-04-01,April 2024,Surat,Potato,24.87,kg,Vegetable
+2024-04-01,April 2024,Surat,Rice,65.05,kg,Grain
+2024-04-01,April 2024,Surat,Wheat Flour,46.86,kg,Grain
+2024-04-01,April 2024,Surat,Milk,72.0,litre,Dairy/Oil
+2024-04-01,April 2024,Surat,Petrol,120.1,litre,Fuel
+2024-04-01,April 2024,Surat,Diesel,111.1,litre,Fuel
+2024-04-01,April 2024,Surat,Cooking Oil,166.12,litre,Dairy/Oil
+2024-04-01,April 2024,Surat,Sugar,55.5,kg,Grain
+2024-04-01,April 2024,Jaipur,Tomato,34.53,kg,Vegetable
+2024-04-01,April 2024,Jaipur,Onion,29.52,kg,Vegetable
+2024-04-01,April 2024,Jaipur,Potato,23.18,kg,Vegetable
+2024-04-01,April 2024,Jaipur,Rice,64.31,kg,Grain
+2024-04-01,April 2024,Jaipur,Wheat Flour,48.62,kg,Grain
+2024-04-01,April 2024,Jaipur,Milk,66.74,litre,Dairy/Oil
+2024-04-01,April 2024,Jaipur,Petrol,125.42,litre,Fuel
+2024-04-01,April 2024,Jaipur,Diesel,109.01,litre,Fuel
+2024-04-01,April 2024,Jaipur,Cooking Oil,146.72,litre,Dairy/Oil
+2024-04-01,April 2024,Jaipur,Sugar,50.12,kg,Grain
+2024-04-01,April 2024,Lucknow,Tomato,32.83,kg,Vegetable
+2024-04-01,April 2024,Lucknow,Onion,27.13,kg,Vegetable
+2024-04-01,April 2024,Lucknow,Potato,21.88,kg,Vegetable
+2024-04-01,April 2024,Lucknow,Rice,63.85,kg,Grain
+2024-04-01,April 2024,Lucknow,Wheat Flour,43.64,kg,Grain
+2024-04-01,April 2024,Lucknow,Milk,64.92,litre,Dairy/Oil
+2024-04-01,April 2024,Lucknow,Petrol,121.47,litre,Fuel
+2024-04-01,April 2024,Lucknow,Diesel,97.71,litre,Fuel
+2024-04-01,April 2024,Lucknow,Cooking Oil,152.86,litre,Dairy/Oil
+2024-04-01,April 2024,Lucknow,Sugar,50.18,kg,Grain
+2024-04-01,April 2024,Kolkata,Tomato,33.93,kg,Vegetable
+2024-04-01,April 2024,Kolkata,Onion,29.98,kg,Vegetable
+2024-04-01,April 2024,Kolkata,Potato,23.82,kg,Vegetable
+2024-04-01,April 2024,Kolkata,Rice,67.12,kg,Grain
+2024-04-01,April 2024,Kolkata,Wheat Flour,48.15,kg,Grain
+2024-04-01,April 2024,Kolkata,Milk,70.28,litre,Dairy/Oil
+2024-04-01,April 2024,Kolkata,Petrol,118.49,litre,Fuel
+2024-04-01,April 2024,Kolkata,Diesel,102.43,litre,Fuel
+2024-04-01,April 2024,Kolkata,Cooking Oil,156.71,litre,Dairy/Oil
+2024-04-01,April 2024,Kolkata,Sugar,54.54,kg,Grain
+2024-04-01,April 2024,Chennai,Tomato,39.65,kg,Vegetable
+2024-04-01,April 2024,Chennai,Onion,31.22,kg,Vegetable
+2024-04-01,April 2024,Chennai,Potato,24.88,kg,Vegetable
+2024-04-01,April 2024,Chennai,Rice,71.22,kg,Grain
+2024-04-01,April 2024,Chennai,Wheat Flour,49.6,kg,Grain
+2024-04-01,April 2024,Chennai,Milk,76.23,litre,Dairy/Oil
+2024-04-01,April 2024,Chennai,Petrol,134.43,litre,Fuel
+2024-04-01,April 2024,Chennai,Diesel,112.59,litre,Fuel
+2024-04-01,April 2024,Chennai,Cooking Oil,167.91,litre,Dairy/Oil
+2024-04-01,April 2024,Chennai,Sugar,58.14,kg,Grain
+2024-05-01,May 2024,Mumbai,Tomato,39.76,kg,Vegetable
+2024-05-01,May 2024,Mumbai,Onion,35.89,kg,Vegetable
+2024-05-01,May 2024,Mumbai,Potato,27.61,kg,Vegetable
+2024-05-01,May 2024,Mumbai,Rice,78.38,kg,Grain
+2024-05-01,May 2024,Mumbai,Wheat Flour,54.21,kg,Grain
+2024-05-01,May 2024,Mumbai,Milk,83.21,litre,Dairy/Oil
+2024-05-01,May 2024,Mumbai,Petrol,140.57,litre,Fuel
+2024-05-01,May 2024,Mumbai,Diesel,118.12,litre,Fuel
+2024-05-01,May 2024,Mumbai,Cooking Oil,186.67,litre,Dairy/Oil
+2024-05-01,May 2024,Mumbai,Sugar,59.56,kg,Grain
+2024-05-01,May 2024,Delhi,Tomato,38.88,kg,Vegetable
+2024-05-01,May 2024,Delhi,Onion,34.49,kg,Vegetable
+2024-05-01,May 2024,Delhi,Potato,27.59,kg,Vegetable
+2024-05-01,May 2024,Delhi,Rice,73.13,kg,Grain
+2024-05-01,May 2024,Delhi,Wheat Flour,53.5,kg,Grain
+2024-05-01,May 2024,Delhi,Milk,76.17,litre,Dairy/Oil
+2024-05-01,May 2024,Delhi,Petrol,133.15,litre,Fuel
+2024-05-01,May 2024,Delhi,Diesel,116.76,litre,Fuel
+2024-05-01,May 2024,Delhi,Cooking Oil,174.56,litre,Dairy/Oil
+2024-05-01,May 2024,Delhi,Sugar,60.9,kg,Grain
+2024-05-01,May 2024,Bangalore,Tomato,41.5,kg,Vegetable
+2024-05-01,May 2024,Bangalore,Onion,34.57,kg,Vegetable
+2024-05-01,May 2024,Bangalore,Potato,25.78,kg,Vegetable
+2024-05-01,May 2024,Bangalore,Rice,73.88,kg,Grain
+2024-05-01,May 2024,Bangalore,Wheat Flour,51.38,kg,Grain
+2024-05-01,May 2024,Bangalore,Milk,78.34,litre,Dairy/Oil
+2024-05-01,May 2024,Bangalore,Petrol,137.62,litre,Fuel
+2024-05-01,May 2024,Bangalore,Diesel,125.65,litre,Fuel
+2024-05-01,May 2024,Bangalore,Cooking Oil,172.12,litre,Dairy/Oil
+2024-05-01,May 2024,Bangalore,Sugar,58.16,kg,Grain
+2024-05-01,May 2024,Ahmedabad,Tomato,34.71,kg,Vegetable
+2024-05-01,May 2024,Ahmedabad,Onion,30.78,kg,Vegetable
+2024-05-01,May 2024,Ahmedabad,Potato,24.28,kg,Vegetable
+2024-05-01,May 2024,Ahmedabad,Rice,63.37,kg,Grain
+2024-05-01,May 2024,Ahmedabad,Wheat Flour,46.0,kg,Grain
+2024-05-01,May 2024,Ahmedabad,Milk,71.0,litre,Dairy/Oil
+2024-05-01,May 2024,Ahmedabad,Petrol,118.32,litre,Fuel
+2024-05-01,May 2024,Ahmedabad,Diesel,111.48,litre,Fuel
+2024-05-01,May 2024,Ahmedabad,Cooking Oil,159.22,litre,Dairy/Oil
+2024-05-01,May 2024,Ahmedabad,Sugar,51.74,kg,Grain
+2024-05-01,May 2024,Pune,Tomato,37.27,kg,Vegetable
+2024-05-01,May 2024,Pune,Onion,33.98,kg,Vegetable
+2024-05-01,May 2024,Pune,Potato,25.59,kg,Vegetable
+2024-05-01,May 2024,Pune,Rice,70.36,kg,Grain
+2024-05-01,May 2024,Pune,Wheat Flour,53.46,kg,Grain
+2024-05-01,May 2024,Pune,Milk,78.53,litre,Dairy/Oil
+2024-05-01,May 2024,Pune,Petrol,139.98,litre,Fuel
+2024-05-01,May 2024,Pune,Diesel,119.6,litre,Fuel
+2024-05-01,May 2024,Pune,Cooking Oil,166.4,litre,Dairy/Oil
+2024-05-01,May 2024,Pune,Sugar,55.89,kg,Grain
+2024-05-01,May 2024,Surat,Tomato,37.74,kg,Vegetable
+2024-05-01,May 2024,Surat,Onion,30.78,kg,Vegetable
+2024-05-01,May 2024,Surat,Potato,24.29,kg,Vegetable
+2024-05-01,May 2024,Surat,Rice,70.06,kg,Grain
+2024-05-01,May 2024,Surat,Wheat Flour,47.06,kg,Grain
+2024-05-01,May 2024,Surat,Milk,70.94,litre,Dairy/Oil
+2024-05-01,May 2024,Surat,Petrol,119.91,litre,Fuel
+2024-05-01,May 2024,Surat,Diesel,109.81,litre,Fuel
+2024-05-01,May 2024,Surat,Cooking Oil,152.06,litre,Dairy/Oil
+2024-05-01,May 2024,Surat,Sugar,52.98,kg,Grain
+2024-05-01,May 2024,Jaipur,Tomato,33.58,kg,Vegetable
+2024-05-01,May 2024,Jaipur,Onion,29.53,kg,Vegetable
+2024-05-01,May 2024,Jaipur,Potato,23.85,kg,Vegetable
+2024-05-01,May 2024,Jaipur,Rice,64.55,kg,Grain
+2024-05-01,May 2024,Jaipur,Wheat Flour,48.71,kg,Grain
+2024-05-01,May 2024,Jaipur,Milk,66.67,litre,Dairy/Oil
+2024-05-01,May 2024,Jaipur,Petrol,117.32,litre,Fuel
+2024-05-01,May 2024,Jaipur,Diesel,108.62,litre,Fuel
+2024-05-01,May 2024,Jaipur,Cooking Oil,147.14,litre,Dairy/Oil
+2024-05-01,May 2024,Jaipur,Sugar,54.81,kg,Grain
+2024-05-01,May 2024,Lucknow,Tomato,32.53,kg,Vegetable
+2024-05-01,May 2024,Lucknow,Onion,29.84,kg,Vegetable
+2024-05-01,May 2024,Lucknow,Potato,21.76,kg,Vegetable
+2024-05-01,May 2024,Lucknow,Rice,65.15,kg,Grain
+2024-05-01,May 2024,Lucknow,Wheat Flour,45.73,kg,Grain
+2024-05-01,May 2024,Lucknow,Milk,69.38,litre,Dairy/Oil
+2024-05-01,May 2024,Lucknow,Petrol,112.42,litre,Fuel
+2024-05-01,May 2024,Lucknow,Diesel,103.15,litre,Fuel
+2024-05-01,May 2024,Lucknow,Cooking Oil,155.16,litre,Dairy/Oil
+2024-05-01,May 2024,Lucknow,Sugar,51.42,kg,Grain
+2024-05-01,May 2024,Kolkata,Tomato,35.74,kg,Vegetable
+2024-05-01,May 2024,Kolkata,Onion,29.98,kg,Vegetable
+2024-05-01,May 2024,Kolkata,Potato,23.41,kg,Vegetable
+2024-05-01,May 2024,Kolkata,Rice,65.51,kg,Grain
+2024-05-01,May 2024,Kolkata,Wheat Flour,47.44,kg,Grain
+2024-05-01,May 2024,Kolkata,Milk,70.94,litre,Dairy/Oil
+2024-05-01,May 2024,Kolkata,Petrol,115.62,litre,Fuel
+2024-05-01,May 2024,Kolkata,Diesel,103.52,litre,Fuel
+2024-05-01,May 2024,Kolkata,Cooking Oil,159.77,litre,Dairy/Oil
+2024-05-01,May 2024,Kolkata,Sugar,54.99,kg,Grain
+2024-05-01,May 2024,Chennai,Tomato,37.63,kg,Vegetable
+2024-05-01,May 2024,Chennai,Onion,31.88,kg,Vegetable
+2024-05-01,May 2024,Chennai,Potato,24.64,kg,Vegetable
+2024-05-01,May 2024,Chennai,Rice,67.14,kg,Grain
+2024-05-01,May 2024,Chennai,Wheat Flour,50.22,kg,Grain
+2024-05-01,May 2024,Chennai,Milk,72.01,litre,Dairy/Oil
+2024-05-01,May 2024,Chennai,Petrol,130.87,litre,Fuel
+2024-05-01,May 2024,Chennai,Diesel,108.61,litre,Fuel
+2024-05-01,May 2024,Chennai,Cooking Oil,171.57,litre,Dairy/Oil
+2024-05-01,May 2024,Chennai,Sugar,59.46,kg,Grain
+2024-06-01,June 2024,Mumbai,Tomato,42.22,kg,Vegetable
+2024-06-01,June 2024,Mumbai,Onion,34.62,kg,Vegetable
+2024-06-01,June 2024,Mumbai,Potato,27.07,kg,Vegetable
+2024-06-01,June 2024,Mumbai,Rice,78.28,kg,Grain
+2024-06-01,June 2024,Mumbai,Wheat Flour,56.22,kg,Grain
+2024-06-01,June 2024,Mumbai,Milk,77.34,litre,Dairy/Oil
+2024-06-01,June 2024,Mumbai,Petrol,147.98,litre,Fuel
+2024-06-01,June 2024,Mumbai,Diesel,128.21,litre,Fuel
+2024-06-01,June 2024,Mumbai,Cooking Oil,187.47,litre,Dairy/Oil
+2024-06-01,June 2024,Mumbai,Sugar,63.5,kg,Grain
+2024-06-01,June 2024,Delhi,Tomato,40.05,kg,Vegetable
+2024-06-01,June 2024,Delhi,Onion,32.73,kg,Vegetable
+2024-06-01,June 2024,Delhi,Potato,27.54,kg,Vegetable
+2024-06-01,June 2024,Delhi,Rice,75.26,kg,Grain
+2024-06-01,June 2024,Delhi,Wheat Flour,50.4,kg,Grain
+2024-06-01,June 2024,Delhi,Milk,72.93,litre,Dairy/Oil
+2024-06-01,June 2024,Delhi,Petrol,134.28,litre,Fuel
+2024-06-01,June 2024,Delhi,Diesel,122.49,litre,Fuel
+2024-06-01,June 2024,Delhi,Cooking Oil,179.96,litre,Dairy/Oil
+2024-06-01,June 2024,Delhi,Sugar,57.32,kg,Grain
+2024-06-01,June 2024,Bangalore,Tomato,40.7,kg,Vegetable
+2024-06-01,June 2024,Bangalore,Onion,33.2,kg,Vegetable
+2024-06-01,June 2024,Bangalore,Potato,28.14,kg,Vegetable
+2024-06-01,June 2024,Bangalore,Rice,76.45,kg,Grain
+2024-06-01,June 2024,Bangalore,Wheat Flour,55.58,kg,Grain
+2024-06-01,June 2024,Bangalore,Milk,77.71,litre,Dairy/Oil
+2024-06-01,June 2024,Bangalore,Petrol,137.25,litre,Fuel
+2024-06-01,June 2024,Bangalore,Diesel,118.22,litre,Fuel
+2024-06-01,June 2024,Bangalore,Cooking Oil,166.97,litre,Dairy/Oil
+2024-06-01,June 2024,Bangalore,Sugar,62.69,kg,Grain
+2024-06-01,June 2024,Ahmedabad,Tomato,37.13,kg,Vegetable
+2024-06-01,June 2024,Ahmedabad,Onion,31.5,kg,Vegetable
+2024-06-01,June 2024,Ahmedabad,Potato,25.19,kg,Vegetable
+2024-06-01,June 2024,Ahmedabad,Rice,66.37,kg,Grain
+2024-06-01,June 2024,Ahmedabad,Wheat Flour,49.29,kg,Grain
+2024-06-01,June 2024,Ahmedabad,Milk,72.7,litre,Dairy/Oil
+2024-06-01,June 2024,Ahmedabad,Petrol,127.92,litre,Fuel
+2024-06-01,June 2024,Ahmedabad,Diesel,105.27,litre,Fuel
+2024-06-01,June 2024,Ahmedabad,Cooking Oil,155.23,litre,Dairy/Oil
+2024-06-01,June 2024,Ahmedabad,Sugar,52.0,kg,Grain
+2024-06-01,June 2024,Pune,Tomato,40.65,kg,Vegetable
+2024-06-01,June 2024,Pune,Onion,32.74,kg,Vegetable
+2024-06-01,June 2024,Pune,Potato,25.22,kg,Vegetable
+2024-06-01,June 2024,Pune,Rice,72.5,kg,Grain
+2024-06-01,June 2024,Pune,Wheat Flour,52.45,kg,Grain
+2024-06-01,June 2024,Pune,Milk,74.1,litre,Dairy/Oil
+2024-06-01,June 2024,Pune,Petrol,128.33,litre,Fuel
+2024-06-01,June 2024,Pune,Diesel,118.64,litre,Fuel
+2024-06-01,June 2024,Pune,Cooking Oil,168.82,litre,Dairy/Oil
+2024-06-01,June 2024,Pune,Sugar,59.91,kg,Grain
+2024-06-01,June 2024,Surat,Tomato,36.79,kg,Vegetable
+2024-06-01,June 2024,Surat,Onion,31.68,kg,Vegetable
+2024-06-01,June 2024,Surat,Potato,24.61,kg,Vegetable
+2024-06-01,June 2024,Surat,Rice,67.73,kg,Grain
+2024-06-01,June 2024,Surat,Wheat Flour,50.8,kg,Grain
+2024-06-01,June 2024,Surat,Milk,70.31,litre,Dairy/Oil
+2024-06-01,June 2024,Surat,Petrol,121.46,litre,Fuel
+2024-06-01,June 2024,Surat,Diesel,104.97,litre,Fuel
+2024-06-01,June 2024,Surat,Cooking Oil,163.18,litre,Dairy/Oil
+2024-06-01,June 2024,Surat,Sugar,55.74,kg,Grain
+2024-06-01,June 2024,Jaipur,Tomato,35.63,kg,Vegetable
+2024-06-01,June 2024,Jaipur,Onion,28.26,kg,Vegetable
+2024-06-01,June 2024,Jaipur,Potato,22.43,kg,Vegetable
+2024-06-01,June 2024,Jaipur,Rice,60.91,kg,Grain
+2024-06-01,June 2024,Jaipur,Wheat Flour,45.86,kg,Grain
+2024-06-01,June 2024,Jaipur,Milk,68.12,litre,Dairy/Oil
+2024-06-01,June 2024,Jaipur,Petrol,118.6,litre,Fuel
+2024-06-01,June 2024,Jaipur,Diesel,104.1,litre,Fuel
+2024-06-01,June 2024,Jaipur,Cooking Oil,157.44,litre,Dairy/Oil
+2024-06-01,June 2024,Jaipur,Sugar,51.59,kg,Grain
+2024-06-01,June 2024,Lucknow,Tomato,34.25,kg,Vegetable
+2024-06-01,June 2024,Lucknow,Onion,29.31,kg,Vegetable
+2024-06-01,June 2024,Lucknow,Potato,22.56,kg,Vegetable
+2024-06-01,June 2024,Lucknow,Rice,63.47,kg,Grain
+2024-06-01,June 2024,Lucknow,Wheat Flour,47.25,kg,Grain
+2024-06-01,June 2024,Lucknow,Milk,69.09,litre,Dairy/Oil
+2024-06-01,June 2024,Lucknow,Petrol,113.28,litre,Fuel
+2024-06-01,June 2024,Lucknow,Diesel,106.98,litre,Fuel
+2024-06-01,June 2024,Lucknow,Cooking Oil,148.08,litre,Dairy/Oil
+2024-06-01,June 2024,Lucknow,Sugar,50.06,kg,Grain
+2024-06-01,June 2024,Kolkata,Tomato,35.14,kg,Vegetable
+2024-06-01,June 2024,Kolkata,Onion,30.81,kg,Vegetable
+2024-06-01,June 2024,Kolkata,Potato,23.5,kg,Vegetable
+2024-06-01,June 2024,Kolkata,Rice,63.57,kg,Grain
+2024-06-01,June 2024,Kolkata,Wheat Flour,47.67,kg,Grain
+2024-06-01,June 2024,Kolkata,Milk,66.44,litre,Dairy/Oil
+2024-06-01,June 2024,Kolkata,Petrol,115.99,litre,Fuel
+2024-06-01,June 2024,Kolkata,Diesel,101.91,litre,Fuel
+2024-06-01,June 2024,Kolkata,Cooking Oil,147.19,litre,Dairy/Oil
+2024-06-01,June 2024,Kolkata,Sugar,51.08,kg,Grain
+2024-06-01,June 2024,Chennai,Tomato,36.43,kg,Vegetable
+2024-06-01,June 2024,Chennai,Onion,31.94,kg,Vegetable
+2024-06-01,June 2024,Chennai,Potato,24.4,kg,Vegetable
+2024-06-01,June 2024,Chennai,Rice,68.23,kg,Grain
+2024-06-01,June 2024,Chennai,Wheat Flour,52.4,kg,Grain
+2024-06-01,June 2024,Chennai,Milk,72.89,litre,Dairy/Oil
+2024-06-01,June 2024,Chennai,Petrol,131.95,litre,Fuel
+2024-06-01,June 2024,Chennai,Diesel,109.68,litre,Fuel
+2024-06-01,June 2024,Chennai,Cooking Oil,158.76,litre,Dairy/Oil
+2024-06-01,June 2024,Chennai,Sugar,54.1,kg,Grain
+2024-07-01,July 2024,Mumbai,Tomato,33.36,kg,Vegetable
+2024-07-01,July 2024,Mumbai,Onion,28.11,kg,Vegetable
+2024-07-01,July 2024,Mumbai,Potato,22.26,kg,Vegetable
+2024-07-01,July 2024,Mumbai,Rice,60.65,kg,Grain
+2024-07-01,July 2024,Mumbai,Wheat Flour,44.25,kg,Grain
+2024-07-01,July 2024,Mumbai,Milk,66.44,litre,Dairy/Oil
+2024-07-01,July 2024,Mumbai,Petrol,114.97,litre,Fuel
+2024-07-01,July 2024,Mumbai,Diesel,102.1,litre,Fuel
+2024-07-01,July 2024,Mumbai,Cooking Oil,149.55,litre,Dairy/Oil
+2024-07-01,July 2024,Mumbai,Sugar,52.74,kg,Grain
+2024-07-01,July 2024,Delhi,Tomato,31.48,kg,Vegetable
+2024-07-01,July 2024,Delhi,Onion,28.32,kg,Vegetable
+2024-07-01,July 2024,Delhi,Potato,22.28,kg,Vegetable
+2024-07-01,July 2024,Delhi,Rice,57.97,kg,Grain
+2024-07-01,July 2024,Delhi,Wheat Flour,45.64,kg,Grain
+2024-07-01,July 2024,Delhi,Milk,66.49,litre,Dairy/Oil
+2024-07-01,July 2024,Delhi,Petrol,108.33,litre,Fuel
+2024-07-01,July 2024,Delhi,Diesel,96.79,litre,Fuel
+2024-07-01,July 2024,Delhi,Cooking Oil,147.38,litre,Dairy/Oil
+2024-07-01,July 2024,Delhi,Sugar,50.73,kg,Grain
+2024-07-01,July 2024,Bangalore,Tomato,32.54,kg,Vegetable
+2024-07-01,July 2024,Bangalore,Onion,27.19,kg,Vegetable
+2024-07-01,July 2024,Bangalore,Potato,22.11,kg,Vegetable
+2024-07-01,July 2024,Bangalore,Rice,61.5,kg,Grain
+2024-07-01,July 2024,Bangalore,Wheat Flour,45.33,kg,Grain
+2024-07-01,July 2024,Bangalore,Milk,64.11,litre,Dairy/Oil
+2024-07-01,July 2024,Bangalore,Petrol,114.93,litre,Fuel
+2024-07-01,July 2024,Bangalore,Diesel,103.29,litre,Fuel
+2024-07-01,July 2024,Bangalore,Cooking Oil,138.85,litre,Dairy/Oil
+2024-07-01,July 2024,Bangalore,Sugar,49.15,kg,Grain
+2024-07-01,July 2024,Ahmedabad,Tomato,30.64,kg,Vegetable
+2024-07-01,July 2024,Ahmedabad,Onion,25.99,kg,Vegetable
+2024-07-01,July 2024,Ahmedabad,Potato,20.02,kg,Vegetable
+2024-07-01,July 2024,Ahmedabad,Rice,55.18,kg,Grain
+2024-07-01,July 2024,Ahmedabad,Wheat Flour,38.43,kg,Grain
+2024-07-01,July 2024,Ahmedabad,Milk,57.69,litre,Dairy/Oil
+2024-07-01,July 2024,Ahmedabad,Petrol,103.34,litre,Fuel
+2024-07-01,July 2024,Ahmedabad,Diesel,87.68,litre,Fuel
+2024-07-01,July 2024,Ahmedabad,Cooking Oil,127.0,litre,Dairy/Oil
+2024-07-01,July 2024,Ahmedabad,Sugar,44.45,kg,Grain
+2024-07-01,July 2024,Pune,Tomato,30.85,kg,Vegetable
+2024-07-01,July 2024,Pune,Onion,26.52,kg,Vegetable
+2024-07-01,July 2024,Pune,Potato,20.98,kg,Vegetable
+2024-07-01,July 2024,Pune,Rice,58.38,kg,Grain
+2024-07-01,July 2024,Pune,Wheat Flour,41.56,kg,Grain
+2024-07-01,July 2024,Pune,Milk,65.09,litre,Dairy/Oil
+2024-07-01,July 2024,Pune,Petrol,112.28,litre,Fuel
+2024-07-01,July 2024,Pune,Diesel,98.94,litre,Fuel
+2024-07-01,July 2024,Pune,Cooking Oil,144.46,litre,Dairy/Oil
+2024-07-01,July 2024,Pune,Sugar,48.59,kg,Grain
+2024-07-01,July 2024,Surat,Tomato,29.34,kg,Vegetable
+2024-07-01,July 2024,Surat,Onion,25.59,kg,Vegetable
+2024-07-01,July 2024,Surat,Potato,20.58,kg,Vegetable
+2024-07-01,July 2024,Surat,Rice,57.48,kg,Grain
+2024-07-01,July 2024,Surat,Wheat Flour,40.52,kg,Grain
+2024-07-01,July 2024,Surat,Milk,56.96,litre,Dairy/Oil
+2024-07-01,July 2024,Surat,Petrol,102.79,litre,Fuel
+2024-07-01,July 2024,Surat,Diesel,90.54,litre,Fuel
+2024-07-01,July 2024,Surat,Cooking Oil,134.53,litre,Dairy/Oil
+2024-07-01,July 2024,Surat,Sugar,46.22,kg,Grain
+2024-07-01,July 2024,Jaipur,Tomato,28.68,kg,Vegetable
+2024-07-01,July 2024,Jaipur,Onion,25.43,kg,Vegetable
+2024-07-01,July 2024,Jaipur,Potato,19.61,kg,Vegetable
+2024-07-01,July 2024,Jaipur,Rice,51.95,kg,Grain
+2024-07-01,July 2024,Jaipur,Wheat Flour,37.25,kg,Grain
+2024-07-01,July 2024,Jaipur,Milk,54.31,litre,Dairy/Oil
+2024-07-01,July 2024,Jaipur,Petrol,97.37,litre,Fuel
+2024-07-01,July 2024,Jaipur,Diesel,84.34,litre,Fuel
+2024-07-01,July 2024,Jaipur,Cooking Oil,122.15,litre,Dairy/Oil
+2024-07-01,July 2024,Jaipur,Sugar,42.71,kg,Grain
+2024-07-01,July 2024,Lucknow,Tomato,27.57,kg,Vegetable
+2024-07-01,July 2024,Lucknow,Onion,24.69,kg,Vegetable
+2024-07-01,July 2024,Lucknow,Potato,18.2,kg,Vegetable
+2024-07-01,July 2024,Lucknow,Rice,52.38,kg,Grain
+2024-07-01,July 2024,Lucknow,Wheat Flour,37.66,kg,Grain
+2024-07-01,July 2024,Lucknow,Milk,57.76,litre,Dairy/Oil
+2024-07-01,July 2024,Lucknow,Petrol,94.05,litre,Fuel
+2024-07-01,July 2024,Lucknow,Diesel,84.63,litre,Fuel
+2024-07-01,July 2024,Lucknow,Cooking Oil,129.3,litre,Dairy/Oil
+2024-07-01,July 2024,Lucknow,Sugar,44.31,kg,Grain
+2024-07-01,July 2024,Kolkata,Tomato,30.33,kg,Vegetable
+2024-07-01,July 2024,Kolkata,Onion,23.91,kg,Vegetable
+2024-07-01,July 2024,Kolkata,Potato,18.95,kg,Vegetable
+2024-07-01,July 2024,Kolkata,Rice,54.81,kg,Grain
+2024-07-01,July 2024,Kolkata,Wheat Flour,40.88,kg,Grain
+2024-07-01,July 2024,Kolkata,Milk,57.16,litre,Dairy/Oil
+2024-07-01,July 2024,Kolkata,Petrol,101.66,litre,Fuel
+2024-07-01,July 2024,Kolkata,Diesel,86.26,litre,Fuel
+2024-07-01,July 2024,Kolkata,Cooking Oil,130.83,litre,Dairy/Oil
+2024-07-01,July 2024,Kolkata,Sugar,42.72,kg,Grain
+2024-07-01,July 2024,Chennai,Tomato,30.94,kg,Vegetable
+2024-07-01,July 2024,Chennai,Onion,26.05,kg,Vegetable
+2024-07-01,July 2024,Chennai,Potato,21.02,kg,Vegetable
+2024-07-01,July 2024,Chennai,Rice,56.26,kg,Grain
+2024-07-01,July 2024,Chennai,Wheat Flour,40.38,kg,Grain
+2024-07-01,July 2024,Chennai,Milk,61.57,litre,Dairy/Oil
+2024-07-01,July 2024,Chennai,Petrol,105.86,litre,Fuel
+2024-07-01,July 2024,Chennai,Diesel,95.27,litre,Fuel
+2024-07-01,July 2024,Chennai,Cooking Oil,131.78,litre,Dairy/Oil
+2024-07-01,July 2024,Chennai,Sugar,47.16,kg,Grain
+2024-08-01,August 2024,Mumbai,Tomato,34.61,kg,Vegetable
+2024-08-01,August 2024,Mumbai,Onion,27.46,kg,Vegetable
+2024-08-01,August 2024,Mumbai,Potato,22.62,kg,Vegetable
+2024-08-01,August 2024,Mumbai,Rice,60.94,kg,Grain
+2024-08-01,August 2024,Mumbai,Wheat Flour,43.99,kg,Grain
+2024-08-01,August 2024,Mumbai,Milk,69.97,litre,Dairy/Oil
+2024-08-01,August 2024,Mumbai,Petrol,116.35,litre,Fuel
+2024-08-01,August 2024,Mumbai,Diesel,106.71,litre,Fuel
+2024-08-01,August 2024,Mumbai,Cooking Oil,145.83,litre,Dairy/Oil
+2024-08-01,August 2024,Mumbai,Sugar,52.69,kg,Grain
+2024-08-01,August 2024,Delhi,Tomato,33.86,kg,Vegetable
+2024-08-01,August 2024,Delhi,Onion,27.76,kg,Vegetable
+2024-08-01,August 2024,Delhi,Potato,21.94,kg,Vegetable
+2024-08-01,August 2024,Delhi,Rice,59.97,kg,Grain
+2024-08-01,August 2024,Delhi,Wheat Flour,43.34,kg,Grain
+2024-08-01,August 2024,Delhi,Milk,66.54,litre,Dairy/Oil
+2024-08-01,August 2024,Delhi,Petrol,117.05,litre,Fuel
+2024-08-01,August 2024,Delhi,Diesel,103.6,litre,Fuel
+2024-08-01,August 2024,Delhi,Cooking Oil,137.63,litre,Dairy/Oil
+2024-08-01,August 2024,Delhi,Sugar,50.64,kg,Grain
+2024-08-01,August 2024,Bangalore,Tomato,35.07,kg,Vegetable
+2024-08-01,August 2024,Bangalore,Onion,27.11,kg,Vegetable
+2024-08-01,August 2024,Bangalore,Potato,21.43,kg,Vegetable
+2024-08-01,August 2024,Bangalore,Rice,63.09,kg,Grain
+2024-08-01,August 2024,Bangalore,Wheat Flour,45.13,kg,Grain
+2024-08-01,August 2024,Bangalore,Milk,67.18,litre,Dairy/Oil
+2024-08-01,August 2024,Bangalore,Petrol,111.2,litre,Fuel
+2024-08-01,August 2024,Bangalore,Diesel,103.78,litre,Fuel
+2024-08-01,August 2024,Bangalore,Cooking Oil,141.26,litre,Dairy/Oil
+2024-08-01,August 2024,Bangalore,Sugar,48.7,kg,Grain
+2024-08-01,August 2024,Ahmedabad,Tomato,28.99,kg,Vegetable
+2024-08-01,August 2024,Ahmedabad,Onion,25.79,kg,Vegetable
+2024-08-01,August 2024,Ahmedabad,Potato,20.33,kg,Vegetable
+2024-08-01,August 2024,Ahmedabad,Rice,55.13,kg,Grain
+2024-08-01,August 2024,Ahmedabad,Wheat Flour,39.44,kg,Grain
+2024-08-01,August 2024,Ahmedabad,Milk,60.19,litre,Dairy/Oil
+2024-08-01,August 2024,Ahmedabad,Petrol,101.89,litre,Fuel
+2024-08-01,August 2024,Ahmedabad,Diesel,92.85,litre,Fuel
+2024-08-01,August 2024,Ahmedabad,Cooking Oil,129.21,litre,Dairy/Oil
+2024-08-01,August 2024,Ahmedabad,Sugar,44.45,kg,Grain
+2024-08-01,August 2024,Pune,Tomato,32.28,kg,Vegetable
+2024-08-01,August 2024,Pune,Onion,26.46,kg,Vegetable
+2024-08-01,August 2024,Pune,Potato,22.13,kg,Vegetable
+2024-08-01,August 2024,Pune,Rice,59.42,kg,Grain
+2024-08-01,August 2024,Pune,Wheat Flour,42.04,kg,Grain
+2024-08-01,August 2024,Pune,Milk,65.14,litre,Dairy/Oil
+2024-08-01,August 2024,Pune,Petrol,109.95,litre,Fuel
+2024-08-01,August 2024,Pune,Diesel,97.62,litre,Fuel
+2024-08-01,August 2024,Pune,Cooking Oil,146.11,litre,Dairy/Oil
+2024-08-01,August 2024,Pune,Sugar,49.2,kg,Grain
+2024-08-01,August 2024,Surat,Tomato,29.43,kg,Vegetable
+2024-08-01,August 2024,Surat,Onion,26.62,kg,Vegetable
+2024-08-01,August 2024,Surat,Potato,20.66,kg,Vegetable
+2024-08-01,August 2024,Surat,Rice,55.17,kg,Grain
+2024-08-01,August 2024,Surat,Wheat Flour,39.33,kg,Grain
+2024-08-01,August 2024,Surat,Milk,60.9,litre,Dairy/Oil
+2024-08-01,August 2024,Surat,Petrol,106.32,litre,Fuel
+2024-08-01,August 2024,Surat,Diesel,92.11,litre,Fuel
+2024-08-01,August 2024,Surat,Cooking Oil,137.82,litre,Dairy/Oil
+2024-08-01,August 2024,Surat,Sugar,47.22,kg,Grain
+2024-08-01,August 2024,Jaipur,Tomato,28.09,kg,Vegetable
+2024-08-01,August 2024,Jaipur,Onion,23.79,kg,Vegetable
+2024-08-01,August 2024,Jaipur,Potato,18.91,kg,Vegetable
+2024-08-01,August 2024,Jaipur,Rice,54.65,kg,Grain
+2024-08-01,August 2024,Jaipur,Wheat Flour,36.99,kg,Grain
+2024-08-01,August 2024,Jaipur,Milk,56.65,litre,Dairy/Oil
+2024-08-01,August 2024,Jaipur,Petrol,102.53,litre,Fuel
+2024-08-01,August 2024,Jaipur,Diesel,90.59,litre,Fuel
+2024-08-01,August 2024,Jaipur,Cooking Oil,124.11,litre,Dairy/Oil
+2024-08-01,August 2024,Jaipur,Sugar,45.05,kg,Grain
+2024-08-01,August 2024,Lucknow,Tomato,27.39,kg,Vegetable
+2024-08-01,August 2024,Lucknow,Onion,24.57,kg,Vegetable
+2024-08-01,August 2024,Lucknow,Potato,18.29,kg,Vegetable
+2024-08-01,August 2024,Lucknow,Rice,51.71,kg,Grain
+2024-08-01,August 2024,Lucknow,Wheat Flour,39.13,kg,Grain
+2024-08-01,August 2024,Lucknow,Milk,53.17,litre,Dairy/Oil
+2024-08-01,August 2024,Lucknow,Petrol,95.2,litre,Fuel
+2024-08-01,August 2024,Lucknow,Diesel,87.4,litre,Fuel
+2024-08-01,August 2024,Lucknow,Cooking Oil,126.22,litre,Dairy/Oil
+2024-08-01,August 2024,Lucknow,Sugar,43.35,kg,Grain
+2024-08-01,August 2024,Kolkata,Tomato,29.97,kg,Vegetable
+2024-08-01,August 2024,Kolkata,Onion,24.6,kg,Vegetable
+2024-08-01,August 2024,Kolkata,Potato,19.11,kg,Vegetable
+2024-08-01,August 2024,Kolkata,Rice,53.07,kg,Grain
+2024-08-01,August 2024,Kolkata,Wheat Flour,37.95,kg,Grain
+2024-08-01,August 2024,Kolkata,Milk,59.16,litre,Dairy/Oil
+2024-08-01,August 2024,Kolkata,Petrol,101.78,litre,Fuel
+2024-08-01,August 2024,Kolkata,Diesel,87.33,litre,Fuel
+2024-08-01,August 2024,Kolkata,Cooking Oil,126.92,litre,Dairy/Oil
+2024-08-01,August 2024,Kolkata,Sugar,46.07,kg,Grain
+2024-08-01,August 2024,Chennai,Tomato,30.41,kg,Vegetable
+2024-08-01,August 2024,Chennai,Onion,26.48,kg,Vegetable
+2024-08-01,August 2024,Chennai,Potato,21.01,kg,Vegetable
+2024-08-01,August 2024,Chennai,Rice,58.39,kg,Grain
+2024-08-01,August 2024,Chennai,Wheat Flour,39.98,kg,Grain
+2024-08-01,August 2024,Chennai,Milk,63.17,litre,Dairy/Oil
+2024-08-01,August 2024,Chennai,Petrol,112.82,litre,Fuel
+2024-08-01,August 2024,Chennai,Diesel,95.12,litre,Fuel
+2024-08-01,August 2024,Chennai,Cooking Oil,139.18,litre,Dairy/Oil
+2024-08-01,August 2024,Chennai,Sugar,49.25,kg,Grain
+2024-09-01,September 2024,Mumbai,Tomato,35.21,kg,Vegetable
+2024-09-01,September 2024,Mumbai,Onion,27.75,kg,Vegetable
+2024-09-01,September 2024,Mumbai,Potato,23.18,kg,Vegetable
+2024-09-01,September 2024,Mumbai,Rice,63.92,kg,Grain
+2024-09-01,September 2024,Mumbai,Wheat Flour,45.65,kg,Grain
+2024-09-01,September 2024,Mumbai,Milk,68.28,litre,Dairy/Oil
+2024-09-01,September 2024,Mumbai,Petrol,123.6,litre,Fuel
+2024-09-01,September 2024,Mumbai,Diesel,107.9,litre,Fuel
+2024-09-01,September 2024,Mumbai,Cooking Oil,148.77,litre,Dairy/Oil
+2024-09-01,September 2024,Mumbai,Sugar,49.75,kg,Grain
+2024-09-01,September 2024,Delhi,Tomato,34.6,kg,Vegetable
+2024-09-01,September 2024,Delhi,Onion,28.43,kg,Vegetable
+2024-09-01,September 2024,Delhi,Potato,21.17,kg,Vegetable
+2024-09-01,September 2024,Delhi,Rice,63.05,kg,Grain
+2024-09-01,September 2024,Delhi,Wheat Flour,45.63,kg,Grain
+2024-09-01,September 2024,Delhi,Milk,63.92,litre,Dairy/Oil
+2024-09-01,September 2024,Delhi,Petrol,114.33,litre,Fuel
+2024-09-01,September 2024,Delhi,Diesel,98.0,litre,Fuel
+2024-09-01,September 2024,Delhi,Cooking Oil,136.63,litre,Dairy/Oil
+2024-09-01,September 2024,Delhi,Sugar,48.68,kg,Grain
+2024-09-01,September 2024,Bangalore,Tomato,34.62,kg,Vegetable
+2024-09-01,September 2024,Bangalore,Onion,26.61,kg,Vegetable
+2024-09-01,September 2024,Bangalore,Potato,22.03,kg,Vegetable
+2024-09-01,September 2024,Bangalore,Rice,60.97,kg,Grain
+2024-09-01,September 2024,Bangalore,Wheat Flour,44.97,kg,Grain
+2024-09-01,September 2024,Bangalore,Milk,67.69,litre,Dairy/Oil
+2024-09-01,September 2024,Bangalore,Petrol,113.59,litre,Fuel
+2024-09-01,September 2024,Bangalore,Diesel,99.26,litre,Fuel
+2024-09-01,September 2024,Bangalore,Cooking Oil,149.06,litre,Dairy/Oil
+2024-09-01,September 2024,Bangalore,Sugar,50.16,kg,Grain
+2024-09-01,September 2024,Ahmedabad,Tomato,29.17,kg,Vegetable
+2024-09-01,September 2024,Ahmedabad,Onion,24.88,kg,Vegetable
+2024-09-01,September 2024,Ahmedabad,Potato,19.28,kg,Vegetable
+2024-09-01,September 2024,Ahmedabad,Rice,53.22,kg,Grain
+2024-09-01,September 2024,Ahmedabad,Wheat Flour,39.99,kg,Grain
+2024-09-01,September 2024,Ahmedabad,Milk,57.53,litre,Dairy/Oil
+2024-09-01,September 2024,Ahmedabad,Petrol,107.27,litre,Fuel
+2024-09-01,September 2024,Ahmedabad,Diesel,88.76,litre,Fuel
+2024-09-01,September 2024,Ahmedabad,Cooking Oil,131.05,litre,Dairy/Oil
+2024-09-01,September 2024,Ahmedabad,Sugar,45.6,kg,Grain
+2024-09-01,September 2024,Pune,Tomato,30.82,kg,Vegetable
+2024-09-01,September 2024,Pune,Onion,27.44,kg,Vegetable
+2024-09-01,September 2024,Pune,Potato,20.9,kg,Vegetable
+2024-09-01,September 2024,Pune,Rice,62.14,kg,Grain
+2024-09-01,September 2024,Pune,Wheat Flour,41.68,kg,Grain
+2024-09-01,September 2024,Pune,Milk,62.11,litre,Dairy/Oil
+2024-09-01,September 2024,Pune,Petrol,106.63,litre,Fuel
+2024-09-01,September 2024,Pune,Diesel,102.03,litre,Fuel
+2024-09-01,September 2024,Pune,Cooking Oil,140.43,litre,Dairy/Oil
+2024-09-01,September 2024,Pune,Sugar,49.06,kg,Grain
+2024-09-01,September 2024,Surat,Tomato,29.28,kg,Vegetable
+2024-09-01,September 2024,Surat,Onion,26.14,kg,Vegetable
+2024-09-01,September 2024,Surat,Potato,19.81,kg,Vegetable
+2024-09-01,September 2024,Surat,Rice,58.33,kg,Grain
+2024-09-01,September 2024,Surat,Wheat Flour,39.6,kg,Grain
+2024-09-01,September 2024,Surat,Milk,57.33,litre,Dairy/Oil
+2024-09-01,September 2024,Surat,Petrol,100.19,litre,Fuel
+2024-09-01,September 2024,Surat,Diesel,91.54,litre,Fuel
+2024-09-01,September 2024,Surat,Cooking Oil,133.46,litre,Dairy/Oil
+2024-09-01,September 2024,Surat,Sugar,43.91,kg,Grain
+2024-09-01,September 2024,Jaipur,Tomato,29.9,kg,Vegetable
+2024-09-01,September 2024,Jaipur,Onion,24.14,kg,Vegetable
+2024-09-01,September 2024,Jaipur,Potato,19.45,kg,Vegetable
+2024-09-01,September 2024,Jaipur,Rice,53.03,kg,Grain
+2024-09-01,September 2024,Jaipur,Wheat Flour,38.41,kg,Grain
+2024-09-01,September 2024,Jaipur,Milk,56.6,litre,Dairy/Oil
+2024-09-01,September 2024,Jaipur,Petrol,96.47,litre,Fuel
+2024-09-01,September 2024,Jaipur,Diesel,84.52,litre,Fuel
+2024-09-01,September 2024,Jaipur,Cooking Oil,130.66,litre,Dairy/Oil
+2024-09-01,September 2024,Jaipur,Sugar,45.6,kg,Grain
+2024-09-01,September 2024,Lucknow,Tomato,28.14,kg,Vegetable
+2024-09-01,September 2024,Lucknow,Onion,23.21,kg,Vegetable
+2024-09-01,September 2024,Lucknow,Potato,19.27,kg,Vegetable
+2024-09-01,September 2024,Lucknow,Rice,51.77,kg,Grain
+2024-09-01,September 2024,Lucknow,Wheat Flour,36.2,kg,Grain
+2024-09-01,September 2024,Lucknow,Milk,53.21,litre,Dairy/Oil
+2024-09-01,September 2024,Lucknow,Petrol,99.96,litre,Fuel
+2024-09-01,September 2024,Lucknow,Diesel,86.86,litre,Fuel
+2024-09-01,September 2024,Lucknow,Cooking Oil,117.66,litre,Dairy/Oil
+2024-09-01,September 2024,Lucknow,Sugar,41.56,kg,Grain
+2024-09-01,September 2024,Kolkata,Tomato,28.61,kg,Vegetable
+2024-09-01,September 2024,Kolkata,Onion,24.92,kg,Vegetable
+2024-09-01,September 2024,Kolkata,Potato,18.66,kg,Vegetable
+2024-09-01,September 2024,Kolkata,Rice,51.77,kg,Grain
+2024-09-01,September 2024,Kolkata,Wheat Flour,40.38,kg,Grain
+2024-09-01,September 2024,Kolkata,Milk,55.01,litre,Dairy/Oil
+2024-09-01,September 2024,Kolkata,Petrol,102.48,litre,Fuel
+2024-09-01,September 2024,Kolkata,Diesel,85.89,litre,Fuel
+2024-09-01,September 2024,Kolkata,Cooking Oil,122.3,litre,Dairy/Oil
+2024-09-01,September 2024,Kolkata,Sugar,42.97,kg,Grain
+2024-09-01,September 2024,Chennai,Tomato,32.2,kg,Vegetable
+2024-09-01,September 2024,Chennai,Onion,27.18,kg,Vegetable
+2024-09-01,September 2024,Chennai,Potato,21.69,kg,Vegetable
+2024-09-01,September 2024,Chennai,Rice,57.16,kg,Grain
+2024-09-01,September 2024,Chennai,Wheat Flour,42.71,kg,Grain
+2024-09-01,September 2024,Chennai,Milk,59.1,litre,Dairy/Oil
+2024-09-01,September 2024,Chennai,Petrol,105.91,litre,Fuel
+2024-09-01,September 2024,Chennai,Diesel,98.25,litre,Fuel
+2024-09-01,September 2024,Chennai,Cooking Oil,129.85,litre,Dairy/Oil
+2024-09-01,September 2024,Chennai,Sugar,45.29,kg,Grain
+2024-10-01,October 2024,Mumbai,Tomato,30.14,kg,Vegetable
+2024-10-01,October 2024,Mumbai,Onion,24.65,kg,Vegetable
+2024-10-01,October 2024,Mumbai,Potato,20.04,kg,Vegetable
+2024-10-01,October 2024,Mumbai,Rice,57.4,kg,Grain
+2024-10-01,October 2024,Mumbai,Wheat Flour,41.07,kg,Grain
+2024-10-01,October 2024,Mumbai,Milk,62.39,litre,Dairy/Oil
+2024-10-01,October 2024,Mumbai,Petrol,109.99,litre,Fuel
+2024-10-01,October 2024,Mumbai,Diesel,91.68,litre,Fuel
+2024-10-01,October 2024,Mumbai,Cooking Oil,131.31,litre,Dairy/Oil
+2024-10-01,October 2024,Mumbai,Sugar,46.01,kg,Grain
+2024-10-01,October 2024,Delhi,Tomato,29.97,kg,Vegetable
+2024-10-01,October 2024,Delhi,Onion,24.18,kg,Vegetable
+2024-10-01,October 2024,Delhi,Potato,20.05,kg,Vegetable
+2024-10-01,October 2024,Delhi,Rice,53.96,kg,Grain
+2024-10-01,October 2024,Delhi,Wheat Flour,39.81,kg,Grain
+2024-10-01,October 2024,Delhi,Milk,57.05,litre,Dairy/Oil
+2024-10-01,October 2024,Delhi,Petrol,99.87,litre,Fuel
+2024-10-01,October 2024,Delhi,Diesel,93.1,litre,Fuel
+2024-10-01,October 2024,Delhi,Cooking Oil,132.09,litre,Dairy/Oil
+2024-10-01,October 2024,Delhi,Sugar,42.95,kg,Grain
+2024-10-01,October 2024,Bangalore,Tomato,31.35,kg,Vegetable
+2024-10-01,October 2024,Bangalore,Onion,25.17,kg,Vegetable
+2024-10-01,October 2024,Bangalore,Potato,20.96,kg,Vegetable
+2024-10-01,October 2024,Bangalore,Rice,57.1,kg,Grain
+2024-10-01,October 2024,Bangalore,Wheat Flour,40.02,kg,Grain
+2024-10-01,October 2024,Bangalore,Milk,55.67,litre,Dairy/Oil
+2024-10-01,October 2024,Bangalore,Petrol,101.42,litre,Fuel
+2024-10-01,October 2024,Bangalore,Diesel,91.1,litre,Fuel
+2024-10-01,October 2024,Bangalore,Cooking Oil,132.79,litre,Dairy/Oil
+2024-10-01,October 2024,Bangalore,Sugar,44.26,kg,Grain
+2024-10-01,October 2024,Ahmedabad,Tomato,26.03,kg,Vegetable
+2024-10-01,October 2024,Ahmedabad,Onion,23.25,kg,Vegetable
+2024-10-01,October 2024,Ahmedabad,Potato,18.87,kg,Vegetable
+2024-10-01,October 2024,Ahmedabad,Rice,49.63,kg,Grain
+2024-10-01,October 2024,Ahmedabad,Wheat Flour,34.82,kg,Grain
+2024-10-01,October 2024,Ahmedabad,Milk,51.01,litre,Dairy/Oil
+2024-10-01,October 2024,Ahmedabad,Petrol,88.24,litre,Fuel
+2024-10-01,October 2024,Ahmedabad,Diesel,84.36,litre,Fuel
+2024-10-01,October 2024,Ahmedabad,Cooking Oil,112.53,litre,Dairy/Oil
+2024-10-01,October 2024,Ahmedabad,Sugar,40.81,kg,Grain
+2024-10-01,October 2024,Pune,Tomato,28.5,kg,Vegetable
+2024-10-01,October 2024,Pune,Onion,24.43,kg,Vegetable
+2024-10-01,October 2024,Pune,Potato,19.73,kg,Vegetable
+2024-10-01,October 2024,Pune,Rice,55.22,kg,Grain
+2024-10-01,October 2024,Pune,Wheat Flour,37.74,kg,Grain
+2024-10-01,October 2024,Pune,Milk,53.62,litre,Dairy/Oil
+2024-10-01,October 2024,Pune,Petrol,96.48,litre,Fuel
+2024-10-01,October 2024,Pune,Diesel,90.98,litre,Fuel
+2024-10-01,October 2024,Pune,Cooking Oil,131.08,litre,Dairy/Oil
+2024-10-01,October 2024,Pune,Sugar,44.17,kg,Grain
+2024-10-01,October 2024,Surat,Tomato,27.82,kg,Vegetable
+2024-10-01,October 2024,Surat,Onion,23.33,kg,Vegetable
+2024-10-01,October 2024,Surat,Potato,17.76,kg,Vegetable
+2024-10-01,October 2024,Surat,Rice,52.58,kg,Grain
+2024-10-01,October 2024,Surat,Wheat Flour,36.42,kg,Grain
+2024-10-01,October 2024,Surat,Milk,52.62,litre,Dairy/Oil
+2024-10-01,October 2024,Surat,Petrol,94.73,litre,Fuel
+2024-10-01,October 2024,Surat,Diesel,78.88,litre,Fuel
+2024-10-01,October 2024,Surat,Cooking Oil,115.36,litre,Dairy/Oil
+2024-10-01,October 2024,Surat,Sugar,42.29,kg,Grain
+2024-10-01,October 2024,Jaipur,Tomato,25.1,kg,Vegetable
+2024-10-01,October 2024,Jaipur,Onion,22.05,kg,Vegetable
+2024-10-01,October 2024,Jaipur,Potato,17.02,kg,Vegetable
+2024-10-01,October 2024,Jaipur,Rice,47.48,kg,Grain
+2024-10-01,October 2024,Jaipur,Wheat Flour,34.18,kg,Grain
+2024-10-01,October 2024,Jaipur,Milk,49.9,litre,Dairy/Oil
+2024-10-01,October 2024,Jaipur,Petrol,91.89,litre,Fuel
+2024-10-01,October 2024,Jaipur,Diesel,76.98,litre,Fuel
+2024-10-01,October 2024,Jaipur,Cooking Oil,114.24,litre,Dairy/Oil
+2024-10-01,October 2024,Jaipur,Sugar,39.19,kg,Grain
+2024-10-01,October 2024,Lucknow,Tomato,26.07,kg,Vegetable
+2024-10-01,October 2024,Lucknow,Onion,22.31,kg,Vegetable
+2024-10-01,October 2024,Lucknow,Potato,17.5,kg,Vegetable
+2024-10-01,October 2024,Lucknow,Rice,45.68,kg,Grain
+2024-10-01,October 2024,Lucknow,Wheat Flour,32.6,kg,Grain
+2024-10-01,October 2024,Lucknow,Milk,48.41,litre,Dairy/Oil
+2024-10-01,October 2024,Lucknow,Petrol,88.9,litre,Fuel
+2024-10-01,October 2024,Lucknow,Diesel,73.5,litre,Fuel
+2024-10-01,October 2024,Lucknow,Cooking Oil,111.11,litre,Dairy/Oil
+2024-10-01,October 2024,Lucknow,Sugar,38.85,kg,Grain
+2024-10-01,October 2024,Kolkata,Tomato,26.02,kg,Vegetable
+2024-10-01,October 2024,Kolkata,Onion,22.65,kg,Vegetable
+2024-10-01,October 2024,Kolkata,Potato,16.95,kg,Vegetable
+2024-10-01,October 2024,Kolkata,Rice,46.45,kg,Grain
+2024-10-01,October 2024,Kolkata,Wheat Flour,36.09,kg,Grain
+2024-10-01,October 2024,Kolkata,Milk,51.13,litre,Dairy/Oil
+2024-10-01,October 2024,Kolkata,Petrol,92.56,litre,Fuel
+2024-10-01,October 2024,Kolkata,Diesel,78.86,litre,Fuel
+2024-10-01,October 2024,Kolkata,Cooking Oil,111.75,litre,Dairy/Oil
+2024-10-01,October 2024,Kolkata,Sugar,40.96,kg,Grain
+2024-10-01,October 2024,Chennai,Tomato,29.2,kg,Vegetable
+2024-10-01,October 2024,Chennai,Onion,24.08,kg,Vegetable
+2024-10-01,October 2024,Chennai,Potato,18.47,kg,Vegetable
+2024-10-01,October 2024,Chennai,Rice,52.44,kg,Grain
+2024-10-01,October 2024,Chennai,Wheat Flour,37.27,kg,Grain
+2024-10-01,October 2024,Chennai,Milk,52.57,litre,Dairy/Oil
+2024-10-01,October 2024,Chennai,Petrol,101.4,litre,Fuel
+2024-10-01,October 2024,Chennai,Diesel,81.96,litre,Fuel
+2024-10-01,October 2024,Chennai,Cooking Oil,128.38,litre,Dairy/Oil
+2024-10-01,October 2024,Chennai,Sugar,42.3,kg,Grain
+2024-11-01,November 2024,Mumbai,Tomato,30.07,kg,Vegetable
+2024-11-01,November 2024,Mumbai,Onion,25.98,kg,Vegetable
+2024-11-01,November 2024,Mumbai,Potato,21.47,kg,Vegetable
+2024-11-01,November 2024,Mumbai,Rice,58.25,kg,Grain
+2024-11-01,November 2024,Mumbai,Wheat Flour,42.67,kg,Grain
+2024-11-01,November 2024,Mumbai,Milk,60.98,litre,Dairy/Oil
+2024-11-01,November 2024,Mumbai,Petrol,108.65,litre,Fuel
+2024-11-01,November 2024,Mumbai,Diesel,96.4,litre,Fuel
+2024-11-01,November 2024,Mumbai,Cooking Oil,131.18,litre,Dairy/Oil
+2024-11-01,November 2024,Mumbai,Sugar,46.53,kg,Grain
+2024-11-01,November 2024,Delhi,Tomato,28.87,kg,Vegetable
+2024-11-01,November 2024,Delhi,Onion,25.96,kg,Vegetable
+2024-11-01,November 2024,Delhi,Potato,20.68,kg,Vegetable
+2024-11-01,November 2024,Delhi,Rice,51.94,kg,Grain
+2024-11-01,November 2024,Delhi,Wheat Flour,40.41,kg,Grain
+2024-11-01,November 2024,Delhi,Milk,59.86,litre,Dairy/Oil
+2024-11-01,November 2024,Delhi,Petrol,98.71,litre,Fuel
+2024-11-01,November 2024,Delhi,Diesel,89.71,litre,Fuel
+2024-11-01,November 2024,Delhi,Cooking Oil,134.05,litre,Dairy/Oil
+2024-11-01,November 2024,Delhi,Sugar,42.47,kg,Grain
+2024-11-01,November 2024,Bangalore,Tomato,30.84,kg,Vegetable
+2024-11-01,November 2024,Bangalore,Onion,24.69,kg,Vegetable
+2024-11-01,November 2024,Bangalore,Potato,21.02,kg,Vegetable
+2024-11-01,November 2024,Bangalore,Rice,58.05,kg,Grain
+2024-11-01,November 2024,Bangalore,Wheat Flour,42.11,kg,Grain
+2024-11-01,November 2024,Bangalore,Milk,58.31,litre,Dairy/Oil
+2024-11-01,November 2024,Bangalore,Petrol,107.58,litre,Fuel
+2024-11-01,November 2024,Bangalore,Diesel,93.85,litre,Fuel
+2024-11-01,November 2024,Bangalore,Cooking Oil,128.67,litre,Dairy/Oil
+2024-11-01,November 2024,Bangalore,Sugar,46.85,kg,Grain
+2024-11-01,November 2024,Ahmedabad,Tomato,25.75,kg,Vegetable
+2024-11-01,November 2024,Ahmedabad,Onion,22.72,kg,Vegetable
+2024-11-01,November 2024,Ahmedabad,Potato,17.51,kg,Vegetable
+2024-11-01,November 2024,Ahmedabad,Rice,47.62,kg,Grain
+2024-11-01,November 2024,Ahmedabad,Wheat Flour,34.48,kg,Grain
+2024-11-01,November 2024,Ahmedabad,Milk,53.22,litre,Dairy/Oil
+2024-11-01,November 2024,Ahmedabad,Petrol,91.22,litre,Fuel
+2024-11-01,November 2024,Ahmedabad,Diesel,82.82,litre,Fuel
+2024-11-01,November 2024,Ahmedabad,Cooking Oil,111.91,litre,Dairy/Oil
+2024-11-01,November 2024,Ahmedabad,Sugar,39.75,kg,Grain
+2024-11-01,November 2024,Pune,Tomato,29.28,kg,Vegetable
+2024-11-01,November 2024,Pune,Onion,25.01,kg,Vegetable
+2024-11-01,November 2024,Pune,Potato,19.09,kg,Vegetable
+2024-11-01,November 2024,Pune,Rice,54.13,kg,Grain
+2024-11-01,November 2024,Pune,Wheat Flour,40.38,kg,Grain
+2024-11-01,November 2024,Pune,Milk,57.03,litre,Dairy/Oil
+2024-11-01,November 2024,Pune,Petrol,97.44,litre,Fuel
+2024-11-01,November 2024,Pune,Diesel,83.32,litre,Fuel
+2024-11-01,November 2024,Pune,Cooking Oil,131.04,litre,Dairy/Oil
+2024-11-01,November 2024,Pune,Sugar,41.65,kg,Grain
+2024-11-01,November 2024,Surat,Tomato,28.57,kg,Vegetable
+2024-11-01,November 2024,Surat,Onion,23.02,kg,Vegetable
+2024-11-01,November 2024,Surat,Potato,19.17,kg,Vegetable
+2024-11-01,November 2024,Surat,Rice,52.0,kg,Grain
+2024-11-01,November 2024,Surat,Wheat Flour,38.55,kg,Grain
+2024-11-01,November 2024,Surat,Milk,52.45,litre,Dairy/Oil
+2024-11-01,November 2024,Surat,Petrol,97.08,litre,Fuel
+2024-11-01,November 2024,Surat,Diesel,81.81,litre,Fuel
+2024-11-01,November 2024,Surat,Cooking Oil,119.1,litre,Dairy/Oil
+2024-11-01,November 2024,Surat,Sugar,41.84,kg,Grain
+2024-11-01,November 2024,Jaipur,Tomato,27.17,kg,Vegetable
+2024-11-01,November 2024,Jaipur,Onion,22.88,kg,Vegetable
+2024-11-01,November 2024,Jaipur,Potato,17.93,kg,Vegetable
+2024-11-01,November 2024,Jaipur,Rice,47.62,kg,Grain
+2024-11-01,November 2024,Jaipur,Wheat Flour,34.65,kg,Grain
+2024-11-01,November 2024,Jaipur,Milk,51.84,litre,Dairy/Oil
+2024-11-01,November 2024,Jaipur,Petrol,87.57,litre,Fuel
+2024-11-01,November 2024,Jaipur,Diesel,75.51,litre,Fuel
+2024-11-01,November 2024,Jaipur,Cooking Oil,111.84,litre,Dairy/Oil
+2024-11-01,November 2024,Jaipur,Sugar,38.45,kg,Grain
+2024-11-01,November 2024,Lucknow,Tomato,25.13,kg,Vegetable
+2024-11-01,November 2024,Lucknow,Onion,20.81,kg,Vegetable
+2024-11-01,November 2024,Lucknow,Potato,16.32,kg,Vegetable
+2024-11-01,November 2024,Lucknow,Rice,44.76,kg,Grain
+2024-11-01,November 2024,Lucknow,Wheat Flour,35.87,kg,Grain
+2024-11-01,November 2024,Lucknow,Milk,49.23,litre,Dairy/Oil
+2024-11-01,November 2024,Lucknow,Petrol,87.05,litre,Fuel
+2024-11-01,November 2024,Lucknow,Diesel,78.33,litre,Fuel
+2024-11-01,November 2024,Lucknow,Cooking Oil,108.02,litre,Dairy/Oil
+2024-11-01,November 2024,Lucknow,Sugar,40.21,kg,Grain
+2024-11-01,November 2024,Kolkata,Tomato,27.22,kg,Vegetable
+2024-11-01,November 2024,Kolkata,Onion,21.14,kg,Vegetable
+2024-11-01,November 2024,Kolkata,Potato,17.49,kg,Vegetable
+2024-11-01,November 2024,Kolkata,Rice,50.35,kg,Grain
+2024-11-01,November 2024,Kolkata,Wheat Flour,36.85,kg,Grain
+2024-11-01,November 2024,Kolkata,Milk,50.99,litre,Dairy/Oil
+2024-11-01,November 2024,Kolkata,Petrol,91.88,litre,Fuel
+2024-11-01,November 2024,Kolkata,Diesel,76.74,litre,Fuel
+2024-11-01,November 2024,Kolkata,Cooking Oil,120.29,litre,Dairy/Oil
+2024-11-01,November 2024,Kolkata,Sugar,38.63,kg,Grain
+2024-11-01,November 2024,Chennai,Tomato,29.61,kg,Vegetable
+2024-11-01,November 2024,Chennai,Onion,23.98,kg,Vegetable
+2024-11-01,November 2024,Chennai,Potato,19.1,kg,Vegetable
+2024-11-01,November 2024,Chennai,Rice,52.04,kg,Grain
+2024-11-01,November 2024,Chennai,Wheat Flour,36.78,kg,Grain
+2024-11-01,November 2024,Chennai,Milk,53.04,litre,Dairy/Oil
+2024-11-01,November 2024,Chennai,Petrol,94.61,litre,Fuel
+2024-11-01,November 2024,Chennai,Diesel,82.38,litre,Fuel
+2024-11-01,November 2024,Chennai,Cooking Oil,126.28,litre,Dairy/Oil
+2024-11-01,November 2024,Chennai,Sugar,41.89,kg,Grain
+2024-12-01,December 2024,Mumbai,Tomato,32.97,kg,Vegetable
+2024-12-01,December 2024,Mumbai,Onion,30.1,kg,Vegetable
+2024-12-01,December 2024,Mumbai,Potato,23.88,kg,Vegetable
+2024-12-01,December 2024,Mumbai,Rice,65.96,kg,Grain
+2024-12-01,December 2024,Mumbai,Wheat Flour,48.28,kg,Grain
+2024-12-01,December 2024,Mumbai,Milk,64.52,litre,Dairy/Oil
+2024-12-01,December 2024,Mumbai,Petrol,117.22,litre,Fuel
+2024-12-01,December 2024,Mumbai,Diesel,106.17,litre,Fuel
+2024-12-01,December 2024,Mumbai,Cooking Oil,152.43,litre,Dairy/Oil
+2024-12-01,December 2024,Mumbai,Sugar,49.96,kg,Grain
+2024-12-01,December 2024,Delhi,Tomato,34.04,kg,Vegetable
+2024-12-01,December 2024,Delhi,Onion,26.74,kg,Vegetable
+2024-12-01,December 2024,Delhi,Potato,21.39,kg,Vegetable
+2024-12-01,December 2024,Delhi,Rice,60.72,kg,Grain
+2024-12-01,December 2024,Delhi,Wheat Flour,44.41,kg,Grain
+2024-12-01,December 2024,Delhi,Milk,64.31,litre,Dairy/Oil
+2024-12-01,December 2024,Delhi,Petrol,108.67,litre,Fuel
+2024-12-01,December 2024,Delhi,Diesel,102.74,litre,Fuel
+2024-12-01,December 2024,Delhi,Cooking Oil,139.65,litre,Dairy/Oil
+2024-12-01,December 2024,Delhi,Sugar,47.67,kg,Grain
+2024-12-01,December 2024,Bangalore,Tomato,34.91,kg,Vegetable
+2024-12-01,December 2024,Bangalore,Onion,29.28,kg,Vegetable
+2024-12-01,December 2024,Bangalore,Potato,23.21,kg,Vegetable
+2024-12-01,December 2024,Bangalore,Rice,63.51,kg,Grain
+2024-12-01,December 2024,Bangalore,Wheat Flour,45.5,kg,Grain
+2024-12-01,December 2024,Bangalore,Milk,65.29,litre,Dairy/Oil
+2024-12-01,December 2024,Bangalore,Petrol,110.6,litre,Fuel
+2024-12-01,December 2024,Bangalore,Diesel,99.88,litre,Fuel
+2024-12-01,December 2024,Bangalore,Cooking Oil,143.75,litre,Dairy/Oil
+2024-12-01,December 2024,Bangalore,Sugar,49.19,kg,Grain
+2024-12-01,December 2024,Ahmedabad,Tomato,30.67,kg,Vegetable
+2024-12-01,December 2024,Ahmedabad,Onion,24.99,kg,Vegetable
+2024-12-01,December 2024,Ahmedabad,Potato,19.16,kg,Vegetable
+2024-12-01,December 2024,Ahmedabad,Rice,53.46,kg,Grain
+2024-12-01,December 2024,Ahmedabad,Wheat Flour,40.73,kg,Grain
+2024-12-01,December 2024,Ahmedabad,Milk,55.54,litre,Dairy/Oil
+2024-12-01,December 2024,Ahmedabad,Petrol,106.62,litre,Fuel
+2024-12-01,December 2024,Ahmedabad,Diesel,89.96,litre,Fuel
+2024-12-01,December 2024,Ahmedabad,Cooking Oil,129.75,litre,Dairy/Oil
+2024-12-01,December 2024,Ahmedabad,Sugar,45.42,kg,Grain
+2024-12-01,December 2024,Pune,Tomato,33.45,kg,Vegetable
+2024-12-01,December 2024,Pune,Onion,26.59,kg,Vegetable
+2024-12-01,December 2024,Pune,Potato,21.98,kg,Vegetable
+2024-12-01,December 2024,Pune,Rice,59.79,kg,Grain
+2024-12-01,December 2024,Pune,Wheat Flour,42.19,kg,Grain
+2024-12-01,December 2024,Pune,Milk,65.01,litre,Dairy/Oil
+2024-12-01,December 2024,Pune,Petrol,114.55,litre,Fuel
+2024-12-01,December 2024,Pune,Diesel,98.74,litre,Fuel
+2024-12-01,December 2024,Pune,Cooking Oil,145.32,litre,Dairy/Oil
+2024-12-01,December 2024,Pune,Sugar,50.39,kg,Grain
+2024-12-01,December 2024,Surat,Tomato,31.24,kg,Vegetable
+2024-12-01,December 2024,Surat,Onion,26.36,kg,Vegetable
+2024-12-01,December 2024,Surat,Potato,20.8,kg,Vegetable
+2024-12-01,December 2024,Surat,Rice,57.11,kg,Grain
+2024-12-01,December 2024,Surat,Wheat Flour,41.28,kg,Grain
+2024-12-01,December 2024,Surat,Milk,60.66,litre,Dairy/Oil
+2024-12-01,December 2024,Surat,Petrol,101.47,litre,Fuel
+2024-12-01,December 2024,Surat,Diesel,95.3,litre,Fuel
+2024-12-01,December 2024,Surat,Cooking Oil,137.53,litre,Dairy/Oil
+2024-12-01,December 2024,Surat,Sugar,43.74,kg,Grain
+2024-12-01,December 2024,Jaipur,Tomato,30.05,kg,Vegetable
+2024-12-01,December 2024,Jaipur,Onion,23.35,kg,Vegetable
+2024-12-01,December 2024,Jaipur,Potato,19.08,kg,Vegetable
+2024-12-01,December 2024,Jaipur,Rice,54.65,kg,Grain
+2024-12-01,December 2024,Jaipur,Wheat Flour,37.48,kg,Grain
+2024-12-01,December 2024,Jaipur,Milk,58.05,litre,Dairy/Oil
+2024-12-01,December 2024,Jaipur,Petrol,103.23,litre,Fuel
+2024-12-01,December 2024,Jaipur,Diesel,87.37,litre,Fuel
+2024-12-01,December 2024,Jaipur,Cooking Oil,119.88,litre,Dairy/Oil
+2024-12-01,December 2024,Jaipur,Sugar,42.72,kg,Grain
+2024-12-01,December 2024,Lucknow,Tomato,28.83,kg,Vegetable
+2024-12-01,December 2024,Lucknow,Onion,24.89,kg,Vegetable
+2024-12-01,December 2024,Lucknow,Potato,19.25,kg,Vegetable
+2024-12-01,December 2024,Lucknow,Rice,50.99,kg,Grain
+2024-12-01,December 2024,Lucknow,Wheat Flour,38.51,kg,Grain
+2024-12-01,December 2024,Lucknow,Milk,55.32,litre,Dairy/Oil
+2024-12-01,December 2024,Lucknow,Petrol,100.59,litre,Fuel
+2024-12-01,December 2024,Lucknow,Diesel,82.14,litre,Fuel
+2024-12-01,December 2024,Lucknow,Cooking Oil,126.72,litre,Dairy/Oil
+2024-12-01,December 2024,Lucknow,Sugar,42.93,kg,Grain
+2024-12-01,December 2024,Kolkata,Tomato,30.76,kg,Vegetable
+2024-12-01,December 2024,Kolkata,Onion,24.11,kg,Vegetable
+2024-12-01,December 2024,Kolkata,Potato,19.86,kg,Vegetable
+2024-12-01,December 2024,Kolkata,Rice,56.23,kg,Grain
+2024-12-01,December 2024,Kolkata,Wheat Flour,37.64,kg,Grain
+2024-12-01,December 2024,Kolkata,Milk,59.33,litre,Dairy/Oil
+2024-12-01,December 2024,Kolkata,Petrol,102.84,litre,Fuel
+2024-12-01,December 2024,Kolkata,Diesel,84.39,litre,Fuel
+2024-12-01,December 2024,Kolkata,Cooking Oil,124.86,litre,Dairy/Oil
+2024-12-01,December 2024,Kolkata,Sugar,45.02,kg,Grain
+2024-12-01,December 2024,Chennai,Tomato,30.14,kg,Vegetable
+2024-12-01,December 2024,Chennai,Onion,26.47,kg,Vegetable
+2024-12-01,December 2024,Chennai,Potato,20.68,kg,Vegetable
+2024-12-01,December 2024,Chennai,Rice,58.45,kg,Grain
+2024-12-01,December 2024,Chennai,Wheat Flour,40.09,kg,Grain
+2024-12-01,December 2024,Chennai,Milk,63.16,litre,Dairy/Oil
+2024-12-01,December 2024,Chennai,Petrol,113.27,litre,Fuel
+2024-12-01,December 2024,Chennai,Diesel,98.93,litre,Fuel
+2024-12-01,December 2024,Chennai,Cooking Oil,139.91,litre,Dairy/Oil
+2024-12-01,December 2024,Chennai,Sugar,45.5,kg,Grain
